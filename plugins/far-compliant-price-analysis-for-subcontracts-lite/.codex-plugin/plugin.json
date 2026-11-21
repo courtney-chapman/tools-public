@@ -1,0 +1,27 @@
+{
+  "name": "far-compliant-price-analysis-for-subcontracts-lite",
+  "version": "0.2.6",
+  "description": "Bid summaries and price analyses for government-prime or higher-tier subcontract awards, options, and modifications, including materials-only actions.",
+  "author": {
+    "name": "courtney-chapman",
+    "url": "https://github.com/courtney-chapman"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FAR Subcontract Price Analysis",
+    "shortDescription": "Subcontract price review",
+    "longDescription": "Draft a BID SUMMARY & PRICE ANALYSIS for government-prime or higher-tier subcontract awards, options, and modifications, including materials-only actions.",
+    "developerName": "courtney-chapman",
+    "category": "Productivity",
+    "capabilities": [
+      "Web Search"
+    ],
+    "defaultPrompt": "Analyze this subcontract price and draft a bid summary.",
+    "websiteURL": "https://github.com/courtney-chapman",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  },
+  "homepage": "https://github.com/courtney-chapman/tools-public/tree/main/plugins/far-compliant-price-analysis-for-subcontracts-lite",
+  "repository": "https://github.com/courtney-chapman/tools-public",
+  "license": "CC-BY-NC-4.0"
+}

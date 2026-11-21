@@ -1,0 +1,11 @@
+{
+  "name": "far-compliant-price-analysis-for-goods",
+  "version": "0.1.5",
+  "description": "Research public price evidence and draft a standalone government-funded fixed-price goods justification. Use the subcontract or Commercial/Indirect plugin for those purchasing records.",
+  "author": {
+    "name": "courtney-chapman"
+  },
+  "homepage": "https://github.com/courtney-chapman/tools-public/tree/main/plugins/far-compliant-price-analysis-for-goods",
+  "repository": "https://github.com/courtney-chapman/tools-public",
+  "license": "CC-BY-NC-4.0"
+}

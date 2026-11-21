@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="color-scheme" content="light dark">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Government Property Record Template Generator</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css?v=20261116-brand">
+  <script src="app.js" defer></script>
+  <script src="review.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <header class="masthead app-brand-header"><div class="app-brand-header__inner"><p class="app-brand-header__eyebrow">Standalone offline demonstration</p><h1>Government Property Record Template Generator</h1></div></header>
+<div class="app-brand-intro"><p>Create property snapshot and transaction-history CSV templates.</p></div>
+  <main class="wrap">
+    <section class="notice" aria-labelledby="notice-title">
+      <h2 id="notice-title">Check your contract first</h2>
+      <p>These templates do not determine which clauses apply or make a record compliant. Check your contract, any deviations or additional terms, and Property Administrator approvals. FAR 52.245-1 is the baseline here; select the DFARS option only when DFARS 252.245-7005 applies to your contract.</p>
+    </section>
+
+    <nav id="page-nav" class="page-nav" aria-label="Tool steps">
+      <a href="#step-1" data-step-link="1"><span>1</span><strong>Choose</strong><small>Template and clauses</small></a>
+      <a href="#step-2" data-step-link="2"><span>2</span><strong>Customize</strong><small>Columns and order</small></a>
+      <a href="#step-3" data-step-link="3"><span>3</span><strong>Download</strong><small>CSV and dictionary</small></a>
+      <a href="#step-4" data-step-link="4"><span>4</span><strong>Check CSV</strong><small>Local review</small></a>
+    </nav>
+
+    <section id="step-1" class="card step-panel" data-step="1" aria-labelledby="setup-title">
+      <div class="section-heading"><span class="step">1</span><div><h2 id="setup-title">Choose a starting point</h2><p>Equipment and material are convenience views, not separate FAR-required formats.</p></div></div>
+      <div class="controls">
+        <label for="template">Template type
+          <select id="template">
+            <option value="general">General Government Property Record</option>
+            <option value="equipment">Equipment Record</option>
+            <option value="material">Material Record</option>
+          </select>
+        </label>
+        <label for="regime">Regulatory source set
+          <select id="regime">
+            <option value="far">FAR 52.245-1 baseline</option>
+            <option value="dfars">FAR baseline + applicable DFARS 252.245-7005</option>
+          </select>
+        </label>
+      </div>
+      <p id="template-note" class="helper"></p>
+      <a class="next-link" href="#step-2">Next: Customize columns →</a>
+    </section>
+
+    <section id="step-2" class="card step-panel" data-step="2" aria-labelledby="fields-title" hidden>
+      <div class="section-heading"><span class="step">2</span><div><h2 id="fields-title">Review and arrange fields</h2><p>Selections affect both downloads and the printable dictionary. Use the arrows to reorder columns within each file.</p></div></div>
+      <div class="legend"><span class="badge regulatory">Regulatory requirement</span><span class="badge conditional">Conditional requirement</span><span class="badge audit">Audit guidance</span><span class="badge optional">Optional administrative field</span></div>
+      <div id="warnings" class="warnings" role="status" aria-live="polite"></div>
+      <div class="toolbar"><button id="restore" type="button" class="secondary">Restore defaults</button></div>
+      <div class="field-groups">
+        <details class="field-details"><summary id="snapshot-fields-title">Property snapshot columns</summary><div id="snapshot-fields" class="field-list"></div></details>
+        <details class="field-details"><summary id="transaction-fields-title">Transaction history columns</summary><div id="transaction-fields" class="field-list"></div></details>
+      </div>
+      <a class="next-link" href="#step-3">Next: Preview and download →</a>
+    </section>
+
+    <section id="step-3" class="card step-panel" data-step="3" aria-labelledby="preview-title" hidden>
+      <div class="section-heading"><span class="step">3</span><div><h2 id="preview-title">Preview and download</h2><p>Each file is independent. Synthetic examples use the same Record ID to show how rows relate; the app never updates one file from the other.</p></div></div>
+      <div class="preview-block"><h3>Property snapshot</h3><p id="snapshot-count" class="helper"></p><div id="snapshot-preview" class="table-scroll"></div><div class="actions"><button id="snapshot-blank" type="button">Download blank snapshot CSV</button><button id="snapshot-example" type="button" class="secondary">Download example snapshot CSV</button></div></div>
+      <div class="preview-block"><h3>Transaction history</h3><p id="transaction-count" class="helper"></p><div id="transaction-preview" class="table-scroll"></div><div class="actions"><button id="transaction-blank" type="button">Download blank history CSV</button><button id="transaction-example" type="button" class="secondary">Download example history CSV</button></div></div>
+    </section>
+
+    <section id="step-4" class="card step-panel" data-step="4" aria-labelledby="review-title" hidden>
+      <div class="section-heading"><span class="step">4</span><div><h2 id="review-title">Review your CSV files</h2><p>Choose files on this device to find missing template columns, selected blank values, and date or number formatting issues. Files stay in this browser session.</p></div></div>
+      <p class="notice-inline"><strong>Record check only:</strong> Results are issues to review, not a compliant/noncompliant decision. This check cannot establish contract applicability, record accuracy, supporting documentation, or a complete auditable history.</p>
+      <div class="controls">
+        <label for="snapshot-upload">Property snapshot CSV
+          <input id="snapshot-upload" type="file" accept=".csv,text/csv">
+        </label>
+        <label for="transaction-upload">Transaction history CSV (optional)
+          <input id="transaction-upload" type="file" accept=".csv,text/csv">
+        </label>
+      </div>
+      <p class="helper">Use the selected FAR/DFARS source set above. The check expects this tool's column names. Conditional item and contract requirements need your own review. Files are never uploaded or saved by the tool.</p>
+      <div class="actions"><button id="review-files" type="button">Check selected CSV files</button><button id="clear-review" type="button" class="secondary">Clear files and results</button></div>
+      <div id="review-results" class="review-results" role="status" aria-live="polite"></div>
+    </section>
+
+    <section id="dictionary-section" class="card step-panel" data-step="3" aria-labelledby="dictionary-title" hidden>
+      <h2 id="dictionary-title">Field dictionary</h2>
+      <p>The <strong>property snapshot</strong> describes the current item and balance. The <strong>transaction history</strong> demonstrates individual events and posting references. The shared <strong>Record ID</strong> connects the examples. These CSVs are not a transaction system and do not replace source documents, procedures, or complete contract-specific records.</p>
+      <details class="extra-details identifier-reference"><summary>Which property identifier is which?</summary>
+        <p class="helper">Quick reference only. The contract and applicable clauses determine which identifiers are needed. This does not add columns or determine IUID requirements.</p>
+        <ul class="identifier-list">
+          <li><strong>Internal asset identifier</strong><p>An organization-assigned tracking reference, distinct from a manufacturer's serial number or a DoD UII. There is no separate Asset Identifier column here. The optional <em>Record ID</em> links this tool's two example files; it does not establish that a local ID satisfies an individual-item tracking requirement. <a href="https://www.acquisition.gov/far/52.245-1">FAR 52.245-1(f)(1)(iii)(A)(4)</a>.</p></li>
+          <li><strong>Manufacturer serial number</strong><p>Distinguishes a unit within the manufacturer's numbering, but is not automatically a UII. Use the snapshot's <em>Serial Number</em> column when the DFARS source set is selected and a serially managed item has no UII; check the contract for other identification needs. <a href="https://www.acquisition.gov/dfars/252.245-7005-management-and-reporting-government-property.">DFARS 252.245-7005(c)(5)</a>.</p></li>
+          <li><strong>Manufacturer part number</strong><p>Identifies an item design or type; multiple units can share one part number. The snapshot has a FAR <em>Part Number</em> column and, in the DFARS source set, a <em>Manufacturer Part Number</em> column. When the applicable DFARS clause allows it because no NSN is available, pair the manufacturer's part number with its CAGE code. <a href="https://www.acquisition.gov/far/52.245-1">FAR 52.245-1(f)(1)(iii)(A)(1)</a>; <a href="https://www.acquisition.gov/dfars/252.245-7005-management-and-reporting-government-property.">DFARS 252.245-7005(c)(1)</a>.</p></li>
+          <li><strong>National Stock Number (NSN)</strong><p>Identifies an item of supply in the Federal catalog, not an individual physical unit. The snapshot's <em>National Stock Number</em> column is conditional: FAR calls for it when needed for identification or disposition; the applicable DFARS clause specifies it or an allowed alternative. <a href="https://www.acquisition.gov/far/52.245-1">FAR 52.245-1(f)(1)(iii)(A)(1)</a>; <a href="https://www.acquisition.gov/dfars/252.245-7005-management-and-reporting-government-property.">DFARS 252.245-7005(a), (c)(1)</a>.</p></li>
+          <li><strong>Unique Item Identifier (UII)</strong><p>Distinguishes an individual item globally; a serial number or local asset ID is not automatically its UII. The snapshot's <em>Unique Item Identifier or Equivalent</em> column applies when available and necessary for individual-item tracking. Separate DoD marking or registration duties depend on the applicable contract. <a href="https://www.acquisition.gov/far/52.245-1">FAR 52.245-1(f)(1)(iii)(A)(4)</a>; <a href="https://www.acquisition.gov/dfars/252.245-7005-management-and-reporting-government-property.">DFARS 252.245-7005(a), (d)</a>.</p></li>
+          <li><strong>Manufacturer CAGE code</strong><p>Identifies the manufacturer entity, not the item. The snapshot's <em>Manufacturer CAGE Code</em> appears in the DFARS source set as part of the conditional manufacturer CAGE plus part-number alternative to an NSN. It is distinct from the <em>Accountable Contract CAGE Code</em>. <a href="https://www.acquisition.gov/dfars/252.245-7005-management-and-reporting-government-property.">DFARS 252.245-7005(a), (c)(1)–(2)</a>.</p></li>
+        </ul>
+      </details>
+      <button id="print-dictionary" type="button" class="secondary">Print field dictionary</button>
+      <details id="dictionary-details" class="extra-details"><summary>View selected field dictionary</summary><div id="dictionary"></div></details>
+      <a class="next-link" href="#step-4">Next: Check your CSV →</a>
+    </section>
+
+    <section class="card step-panel" data-step="4" aria-labelledby="guidance-title" hidden>
+      <details class="extra-details"><summary id="guidance-title">Entry guidance</summary>
+      <ul class="guidance">
+        <li><strong>Dates:</strong> Use one consistent format; the examples use YYYY-MM-DD. Keep transaction date separate from an optional posting entry date.</li>
+        <li><strong>Quantities:</strong> Use numbers in the stated unit of measure. Explain adjustments in your supporting records; the downloaded files do not calculate balances.</li>
+        <li><strong>Monetary values:</strong> Enter unit acquisition cost as a number without a currency symbol. Apply the clause definition and contract terms when determining the amount.</li>
+        <li><strong>Identifiers:</strong> Preserve leading zeros and exact punctuation in contract, NSN, CAGE, serial, and UII values. Format spreadsheet columns as text when importing.</li>
+        <li><strong>Units of measure:</strong> Use a consistent code or term such as EA or FT, and define it in your own procedures.</li>
+      </ul>
+      </details>
+    </section>
+  </main>
+  <footer class="app-brand-footer"><div class="app-brand-footer__inner"><span>Built by Courtney · <a href="https://courtney-chapman.github.io/tools-public/" target="_blank" rel="noopener noreferrer">More tools on GitHub</a></span><span>Provided as-is · Review outputs before use</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "procurement-market-research",
+  "version": "0.1.6",
+  "description": "Research suppliers, public pricing, and procurement evidence for federal buyers and prime contractors.",
+  "author": {
+    "name": "courtney-chapman"
+  },
+  "homepage": "https://github.com/courtney-chapman/tools-public/tree/main/plugins/procurement-market-research",
+  "repository": "https://github.com/courtney-chapman/tools-public",
+  "license": "CC-BY-NC-4.0"
+}

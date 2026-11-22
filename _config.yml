@@ -1,0 +1,11 @@
+title: "Solutions for Government Contractors"
+description: "Solutions for government contractors. Not every problem needs another enterprise system. Start in minutes, not months."
+author: Courtney Chapman
+image: /docs/readme/social_preview.png
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /docs/readme/social_preview.png
+twitter:
+  card: summary_large_image

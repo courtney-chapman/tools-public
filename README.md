@@ -186,11 +186,12 @@ Try an app online, or download its ZIP from Releases to use it offline. The onli
 *Watch a narrated walkthrough online, or download it to watch offline.*
 
 <details markdown="1">
-<summary><strong>See training (1)</strong></summary>
+<summary><strong>See training (2)</strong></summary>
 
 |  |  |
 | --- | --- |
 | <img src="docs/readme/icons/anatomy-of-a-government-contract.png" width="56" alt=""> | **Beyond the Signature: Anatomy of a Government Contract**<br>Explore the anatomy of a federal government contract through an animated technical walkthrough of its sections, line items, clauses, attachments, modifications, and interconnected organizational responsibilities.<br>[Watch](https://courtney-chapman.github.io/tools-public/apps/anatomy-of-a-government-contract/) · [Download](https://github.com/courtney-chapman/tools-public/releases/tag/anatomy-of-a-government-contract-v1.0.0) · [Guide](https://github.com/courtney-chapman/tools-public/blob/main/apps/anatomy-of-a-government-contract/README.md) |
+| <img src="docs/readme/icons/architecture-of-risk.png" width="56" alt=""> | **Beyond the Signature: The Architecture of Risk**<br>Explore how federal government contract types distribute financial risk, establish payment arrangements, shape contractor incentives, and influence organizational responsibilities through animated comparisons of the same project under different contractual arrangements.<br>[Watch](https://courtney-chapman.github.io/tools-public/apps/architecture-of-risk/) · [Download](https://github.com/courtney-chapman/tools-public/releases/tag/architecture-of-risk-v1.0.0) · [Guide](https://github.com/courtney-chapman/tools-public/blob/main/apps/architecture-of-risk/README.md) |
 
 </details>
 <!-- catalog-extra:Contracts:end -->

@@ -29,6 +29,13 @@ def validate(data: dict) -> None:
     formats = {entry["id"]: entry for entry in data["formats"]}
     assert len(formats) == len(data["formats"]), "Duplicate format"
     assert len(data["topics"]) == len(set(data["topics"])), "Duplicate topic"
+    assert len(data["tasks"]) == len(set(data["tasks"])), "Duplicate task"
+    assert len(data["subjects"]) == len(set(data["subjects"])), "Duplicate subject"
+    series = {entry["id"]: entry for entry in data["series"]}
+    assert len(series) == len(data["series"]), "Duplicate series"
+    assert all(s["title"] and s["description"] and s["level"] for s in series.values())
+    ids = {entry["id"] for entry in data["entries"]}
+    assert len(ids) == len(data["entries"]), "Duplicate catalog id"
     for format_ in data["formats"]:
         assert all(format_.get(key) for key in ("label", "singular", "instruction", "primary_label")), format_["id"]
         if guide_id := format_.get("guide_template_id"):
@@ -48,11 +55,26 @@ def validate(data: dict) -> None:
         seen.add(slug)
         assert entry["topic"] in data["topics"] and entry["format"] in formats, slug
         assert entry["title"] and entry["description"], slug
+        assert entry["task"] in data["tasks"] and entry["subject"] in data["subjects"], slug
+        related = entry.get("related_ids", [])
+        assert isinstance(related, list) and len(related) <= 3 and len(related) == len(set(related)), slug
+        assert all(target in ids and target != slug for target in related), f"Invalid related resource: {slug}"
+        if entry["format"] == "training":
+            if entry.get("series_id"):
+                assert entry["series_id"] in series, slug
+                assert isinstance(entry.get("episode"), int) and entry["episode"] > 0, slug
+                assert entry.get("level") in ("Foundational", "Specialized"), slug
+            else:
+                assert "episode" not in entry and entry.get("level") == "Standalone", slug
+        else:
+            assert not any(key in entry for key in ("series_id", "episode", "level")), slug
         assert (ROOT / entry["image"]).is_file(), slug
         assert (ROOT / entry["readme_icon"]).is_file(), slug
         if entry["format"] in ("browser-app", "training"):
             assert (ROOT / "apps" / slug / "index.html").is_file(), slug
             assert entry["online_url"] == SITE + f"apps/{slug}/", slug
+            assert entry["guide_url"] == REPO + f"/blob/main/apps/{slug}/README.md", slug
+            assert (ROOT / "apps" / slug / "README.md").is_file(), slug
             assert entry["offline_release_url"].startswith(REPO + "/releases/tag/"), slug
             tag = entry["offline_release_url"].split("/releases/tag/", 1)[1]
             assert entry["offline_zip_url"] == REPO + f"/releases/download/{tag}/{slug}.zip", slug
@@ -78,6 +100,18 @@ def validate(data: dict) -> None:
             assert entry.get("primary_url"), slug
             if entry["format"] == "python-package":
                 assert entry.get("requirements"), f"Missing Python requirements: {slug}"
+    for series_id in series:
+        episodes = sorted(entry["episode"] for entry in data["entries"] if entry.get("series_id") == series_id)
+        assert episodes == list(range(1, len(episodes) + 1)), f"Invalid episode sequence: {series_id}"
+    homepage = (ROOT / "index.html").read_text(encoding="utf-8")
+    demos = re.findall(
+        r'<article class="demo-card" data-plugin-id="([^"]+)">.*?'
+        r'<a class="demo-release" href="([^"]+)"[^>]*>', homepage, re.DOTALL
+    )
+    assert demos and len(demos) == homepage.count('class="demo-card"') and len({plugin_id for plugin_id, _ in demos}) == len(demos), "Invalid demos"
+    plugins = {entry["id"]: entry for entry in data["entries"] if entry["format"] == "ai-plugin"}
+    for plugin_id, release_url in demos:
+        assert plugin_id in plugins and release_url == plugins[plugin_id]["plugin_release_url"], plugin_id
 
 
 def readme_row(entry: dict, format_: dict) -> str:
@@ -163,13 +197,16 @@ def generated_readme(source: str, data: dict) -> str:
 def site_items(data: dict) -> list[dict]:
     items = []
     for entry in data["entries"]:
-        item = {key: entry[key] for key in ("id", "title", "description", "image")}
+        item = {key: entry[key] for key in ("id", "title", "description", "image", "task", "subject")}
         item.update(domain=entry["topic"], format=entry["format"])
+        for key in ("related_ids", "series_id", "episode", "level"):
+            if key in entry:
+                item[key] = entry[key]
         if entry["format"] in ("browser-app", "training"):
             item.update(primary_url=entry["online_url"], secondary_url=entry.get("standalone_html_url", entry["offline_zip_url"]))
         elif entry["format"] == "ai-plugin":
             item.update(primary_url=entry["plugin_zip_url"], starter_prompt=entry["starter_prompt"],
-                        expected_result=entry["expected_result"])
+                        expected_result=entry["expected_result"], release_url=entry["plugin_release_url"])
         else:
             item["primary_url"] = entry["primary_url"]
             if entry.get("secondary_url"):
@@ -188,6 +225,7 @@ def main() -> None:
     validate(data)
     items = site_items(data)
     catalog_js = ("window.catalogFormats = " + json.dumps(data["formats"], ensure_ascii=False, indent=2) + ";\n"
+                  "window.catalogSeries = " + json.dumps(data["series"], ensure_ascii=False, indent=2) + ";\n"
                   "window.catalogItems = " + json.dumps(items, ensure_ascii=False, indent=2) + ";\n")
     index = ROOT / "index.html"
     expected_index = versioned_homepage(index.read_text(encoding="utf-8"), {

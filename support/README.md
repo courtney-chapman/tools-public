@@ -31,6 +31,13 @@ It also updates the versioned `catalog.js`, `app.js`, `copy-prompt.js`, and
 after any homepage JavaScript or CSS change, even if catalog entries did not
 change. Use `python3 support/scripts/build_homepage_catalog.py --check` to
 confirm generated files are current; repository validation runs this check.
+Use the controlled `tasks` and `subjects` vocabulary for each entry's search
+terms. Add only closely related published resource IDs to `related_ids` (at
+most three). Training entries use a `series_id`, sequential `episode`, and
+`level`; a standalone training entry uses `level: Standalone` without a series.
+Add a series record when its first episode is published. Follow the
+[resource library release check](RESOURCE_LIBRARY_RELEASE_CHECKLIST.md) for
+visual, link, accessibility, offline, and reference review.
 
 Each format has one entry in the `formats` array with its section name,
 directions, and card action labels. Add tools to `entries` with that format's

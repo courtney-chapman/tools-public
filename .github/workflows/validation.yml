@@ -1,0 +1,20 @@
+name: Published files
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check site JavaScript syntax
+        run: node --check app.js && node --check catalog.js && node --check copy-prompt.js
+      - name: Check published JSON syntax
+        run: python3 -c 'import json, pathlib; [json.loads(p.read_text(encoding="utf-8")) for p in pathlib.Path(".").rglob("*.json") if ".build" not in p.parts]'

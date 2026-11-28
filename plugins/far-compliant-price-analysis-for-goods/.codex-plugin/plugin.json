@@ -1,0 +1,31 @@
+{
+  "name": "far-compliant-price-analysis-for-goods",
+  "version": "0.1.5",
+  "description": "Research public prices and draft a standalone government-funded fixed-price goods justification, outside the subcontract BID SUMMARY or Commercial/Indirect workflows.",
+  "author": {
+    "name": "courtney-chapman",
+    "url": "https://github.com/courtney-chapman"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FAR Goods Price Analysis",
+    "shortDescription": "Price analysis for goods",
+    "longDescription": "Research public price evidence and draft a standalone government-funded fixed-price goods justification. Use the subcontract or Commercial/Indirect plugin for those purchasing records.",
+    "developerName": "courtney-chapman",
+    "category": "Productivity",
+    "capabilities": [
+      "Web Search"
+    ],
+    "defaultPrompt": [
+      "Analyze these goods quotes and draft a file-ready price analysis.",
+      "Research public pricing to support this single-quote goods purchase.",
+      "Compare these quotes on price and lead time for a best-value award."
+    ],
+    "websiteURL": "https://github.com/courtney-chapman",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  },
+  "homepage": "https://github.com/courtney-chapman/tools-public/tree/main/plugins/far-compliant-price-analysis-for-goods",
+  "repository": "https://github.com/courtney-chapman/tools-public",
+  "license": "CC-BY-NC-4.0"
+}

@@ -1,0 +1,95 @@
+{
+  "name": "tools-public",
+  "owner": {
+    "name": "courtney-chapman"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for federal procurement and government property work."
+  },
+  "plugins": [
+    {
+      "name": "procurement-market-research",
+      "source": "./plugins/procurement-market-research",
+      "description": "Research suppliers, public pricing, and procurement evidence for federal buyers and prime contractors.",
+      "category": "productivity"
+    },
+    {
+      "name": "oem-publisher-reseller-research",
+      "source": "./plugins/oem-publisher-reseller-research",
+      "description": "Investigate public evidence of manufacturers, publishers, distributors, resellers, authorization scope, affiliations, and purchasing channel restrictions.",
+      "category": "productivity"
+    },
+    {
+      "name": "government-property-ltdd-relief-letter-generator",
+      "source": "./plugins/government-property-ltdd-relief-letter-generator",
+      "description": "Generate or validate fact-based, audit-defensive Government Property LTDD relief packages under FAR 52.245-1(f)(1)(vii)(B).",
+      "category": "productivity"
+    },
+    {
+      "name": "government-property-receipt-discrepancy",
+      "source": "./plugins/government-property-receipt-discrepancy",
+      "description": "Generate or validate concise correspondence about undocumented GFP arrivals, shipment differences, and unresolved accountable contracts.",
+      "category": "productivity"
+    },
+    {
+      "name": "government-property-written-direction-request-generator",
+      "source": "./plugins/government-property-written-direction-request-generator",
+      "description": "Draft or validate concise requests for written Government direction on proposed property actions, conflicting instructions, and unresolved next steps.",
+      "category": "productivity"
+    },
+    {
+      "name": "government-property-contract-transfer-guide",
+      "source": "./plugins/government-property-contract-transfer-guide",
+      "description": "Explain Government property contract transfer scenarios, prepare documentation questions, and review plans without deciding authorization.",
+      "category": "productivity"
+    },
+    {
+      "name": "software-saas-negotiation-strategy",
+      "source": "./plugins/software-saas-negotiation-strategy",
+      "description": "Prepare evidence-based SaaS negotiation questions, strategies, and practice for acquisitions under the SAT.",
+      "category": "productivity"
+    },
+    {
+      "name": "far-compliant-commercial-item-determination",
+      "source": "./plugins/far-compliant-commercial-item-determination",
+      "description": "Research public evidence and prepare buyer guidance and procurement-file-ready commercial product, commercial service, and COTS determinations under applicable FAR definitions.",
+      "category": "productivity"
+    },
+    {
+      "name": "far-compliant-non-competitive-source-justification",
+      "source": "./plugins/far-compliant-non-competitive-source-justification",
+      "description": "Research suppliers, alternatives, and public pricing, then create evidence-based noncompetitive source justifications for federal prime-contractor subcontract files.",
+      "category": "productivity"
+    },
+    {
+      "name": "far-compliant-price-analysis-for-goods",
+      "source": "./plugins/far-compliant-price-analysis-for-goods",
+      "description": "Research public price evidence and draft a standalone government-funded fixed-price goods justification. Use the subcontract or Commercial/Indirect plugin for those purchasing records.",
+      "category": "productivity"
+    },
+    {
+      "name": "far-compliant-price-analysis-for-subcontracts-lite",
+      "source": "./plugins/far-compliant-price-analysis-for-subcontracts-lite",
+      "description": "Draft a BID SUMMARY & PRICE ANALYSIS for government-prime or higher-tier subcontract awards, options, and modifications, including materials-only actions.",
+      "category": "productivity"
+    },
+    {
+      "name": "make-or-buy-analysis-reviewer",
+      "source": "./plugins/make-or-buy-analysis-reviewer",
+      "description": "Prepare and review evidence-based make, buy, and hybrid analyses for U.S. Government prime contractors.",
+      "category": "productivity"
+    },
+    {
+      "name": "individual-subcontracting-plan-reviewer",
+      "source": "./plugins/individual-subcontracting-plan-reviewer",
+      "description": "Prepare, review, and revise individual small business subcontracting plans and goal calculations for U.S. Government prime contractors.",
+      "category": "productivity"
+    },
+    {
+      "name": "indirect-and-commercial-price-analysis-for-services-lite",
+      "source": "./plugins/indirect-and-commercial-price-analysis-for-services-lite",
+      "description": "Draft concise price analyses for company Commercial and Indirect purchases without assuming federal acquisition requirements or drafting a subcontract BID SUMMARY.",
+      "category": "productivity"
+    }
+  ]
+}

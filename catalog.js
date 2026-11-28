@@ -472,5 +472,16 @@ window.catalogItems = [
     "format": "training",
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/architecture-of-risk/",
     "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/architecture-of-risk-v1.0.0/architecture-of-risk.zip"
+  },
+  {
+    "id": "cpars-response-reviewer",
+    "title": "CPARS Response Reviewer",
+    "description": "Review CPARS findings, contract requirements, evidence gaps, and response drafts; prepare supported contractor comments without assigning an official rating.",
+    "image": "assets/thumbs/thumb_cpars-response-reviewer.png",
+    "domain": "Contracts",
+    "format": "ai-plugin",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/cpars-response-reviewer-v0.1.0/cpars-response-reviewer.zip",
+    "starter_prompt": "Review this fictional CPARS Schedule finding. The Government says prototype A arrived 19 days after its June 1 due date. A signed modification excerpt says prototype A was due July 1, and the Government receipt log shows June 20. My draft says only that I disagree. Compare the dates, identify what evidence to verify, and suggest a supported correction without assigning a rating.",
+    "expected_result": "A date-by-date finding review, evidence gaps, a specific response revision, and a reminder to verify the record before use."
   }
 ];

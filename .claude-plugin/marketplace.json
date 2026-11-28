@@ -96,6 +96,12 @@
       "source": "./plugins/cpars-response-reviewer",
       "description": "Assess evaluation narratives, evidence, rating support, and contractor response drafts without assigning an official rating.",
       "category": "productivity"
+    },
+    {
+      "name": "prime-contract-negotiation-preparation-assistant",
+      "source": "./plugins/prime-contract-negotiation-preparation-assistant",
+      "description": "Prepare evidence-based federal prime-contract negotiation positions and internal or sanitized discussion materials.",
+      "category": "productivity"
     }
   ]
 }

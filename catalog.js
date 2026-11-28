@@ -483,5 +483,16 @@ window.catalogItems = [
     "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/cpars-response-reviewer-v0.1.0/cpars-response-reviewer.zip",
     "starter_prompt": "Review this fictional CPARS Schedule finding. The Government says prototype A arrived 19 days after its June 1 due date. A signed modification excerpt says prototype A was due July 1, and the Government receipt log shows June 20. My draft says only that I disagree. Compare the dates, identify what evidence to verify, and suggest a supported correction without assigning a rating.",
     "expected_result": "A date-by-date finding review, evidence gaps, a specific response revision, and a reminder to verify the record before use."
+  },
+  {
+    "id": "prime-contract-negotiation-preparation-assistant",
+    "title": "Prime Contract Negotiation Preparation Assistant",
+    "description": "Prepare evidence-based prime-contract negotiation positions, compare conditional trade-offs, and draft internal or approved external discussion materials.",
+    "image": "assets/thumbs/thumb_prime-contract-negotiation-preparation-assistant.png",
+    "domain": "Contracts",
+    "format": "ai-plugin",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/prime-contract-negotiation-preparation-assistant-v0.1.0/prime-contract-negotiation-preparation-assistant.zip",
+    "starter_prompt": "For a fictional prime-contract modification, our current proposal offers delivery in 10 weeks. The Government asked us to review the price but gave no target. Contracts has not approved a lower price or later date. Compare three conditional approaches that link price, schedule, scope, and acceptance; identify the evidence and approvals needed without inventing a concession.",
+    "expected_result": "Conditional negotiation packages with distinct give/get terms, trade-offs, evidence gaps, and approval questions; no unsupported price target."
   }
 ];

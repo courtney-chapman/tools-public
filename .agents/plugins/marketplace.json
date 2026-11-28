@@ -171,6 +171,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "prime-contract-negotiation-preparation-assistant",
+      "source": {
+        "source": "local",
+        "path": "./plugins/prime-contract-negotiation-preparation-assistant"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }

@@ -45,6 +45,19 @@ class AppFooterParser(HTMLParser):
             self.text.append(data)
 
 
+class LocalAssetParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.paths: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attributes = dict(attrs)
+        for name in ("src", "href"):
+            value = attributes.get(name)
+            if value and not value.startswith(("#", "//")) and not re.match(r"^[A-Za-z][\w+.-]*:", value):
+                self.paths.append(value.split("?", 1)[0].split("#", 1)[0])
+
+
 def validate() -> list[str]:
     errors: list[str] = []
     app_shell_styles: set[str] = set()
@@ -125,6 +138,11 @@ def validate() -> list[str]:
                     errors.append(f"{relative_path}:{number}: broken local link: {raw}")
 
     catalog = json.loads((ROOT / "support/catalog.json").read_text(encoding="utf-8"))
+    homepage_assets = LocalAssetParser()
+    homepage_assets.feed((ROOT / "index.html").read_text(encoding="utf-8"))
+    for asset in homepage_assets.paths:
+        if not (ROOT / asset).is_file():
+            errors.append(f"homepage local asset or link is missing: {asset}")
     training_ids = {entry["id"] for entry in catalog["entries"] if entry["format"] == "training"}
     for index_path in sorted((ROOT / "apps").glob("*/index.html")):
         markup = index_path.read_text(encoding="utf-8")

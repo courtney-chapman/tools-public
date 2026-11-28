@@ -184,6 +184,12 @@ deterministic ZIP contains only the approved self-contained `index.html`;
 the public guide and license remain alongside it in the repository. The
 release image is stored separately from the app ZIP.
 
+Build the Beyond the Signature: Anatomy of a Government Contract training download with
+`python3 support/scripts/package_anatomy_of_a_government_contract.py`. Its
+deterministic ZIP contains only the approved self-contained `index.html`;
+the public guide and license remain alongside it in the repository. The
+release image is stored separately from the app ZIP.
+
 ## Release presentation
 
 Build the Weighted Guidelines Calculator download with

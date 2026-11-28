@@ -649,6 +649,19 @@
       "offline_release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/behind-the-buy-competition-question-v1.0.0",
       "guide_url": "https://github.com/courtney-chapman/tools-public/blob/main/apps/behind-the-buy-competition-question/README.md",
       "offline_zip_url": "https://github.com/courtney-chapman/tools-public/releases/download/behind-the-buy-competition-question-v1.0.0/behind-the-buy-competition-question.zip"
+    },
+    {
+      "id": "anatomy-of-a-government-contract",
+      "topic": "Contracts",
+      "format": "training",
+      "title": "Beyond the Signature: Anatomy of a Government Contract",
+      "description": "Explore the anatomy of a federal government contract through an animated technical walkthrough of its sections, line items, clauses, attachments, modifications, and interconnected organizational responsibilities.",
+      "image": "assets/thumbs/thumb_anatomy-of-a-government-contract.png",
+      "readme_icon": "docs/readme/icons/anatomy-of-a-government-contract.png",
+      "online_url": "https://courtney-chapman.github.io/tools-public/apps/anatomy-of-a-government-contract/",
+      "offline_release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/anatomy-of-a-government-contract-v1.0.0",
+      "guide_url": "https://github.com/courtney-chapman/tools-public/blob/main/apps/anatomy-of-a-government-contract/README.md",
+      "offline_zip_url": "https://github.com/courtney-chapman/tools-public/releases/download/anatomy-of-a-government-contract-v1.0.0/anatomy-of-a-government-contract.zip"
     }
   ]
 }

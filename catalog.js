@@ -452,5 +452,15 @@ window.catalogItems = [
     "format": "training",
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/behind-the-buy-competition-question/",
     "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/behind-the-buy-competition-question-v1.0.0/behind-the-buy-competition-question.zip"
+  },
+  {
+    "id": "anatomy-of-a-government-contract",
+    "title": "Beyond the Signature: Anatomy of a Government Contract",
+    "description": "Explore the anatomy of a federal government contract through an animated technical walkthrough of its sections, line items, clauses, attachments, modifications, and interconnected organizational responsibilities.",
+    "image": "assets/thumbs/thumb_anatomy-of-a-government-contract.png",
+    "domain": "Contracts",
+    "format": "training",
+    "primary_url": "https://courtney-chapman.github.io/tools-public/apps/anatomy-of-a-government-contract/",
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/anatomy-of-a-government-contract-v1.0.0/anatomy-of-a-government-contract.zip"
   }
 ];

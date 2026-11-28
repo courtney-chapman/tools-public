@@ -35,10 +35,6 @@ Only `description`, `quantity`, and `uom` are required CSV headers. Quoted comma
 - Where [DFARS 252.245-7005](https://www.acquisition.gov/dfars/252.245-7005-management-and-reporting-government-property.) applies, required PIEE GFP Module reporting still applies. A PDF from this tool may not replace that reporting.
 - Save through the browser's PDF print destination and inspect the resulting pages before use. Physical paper printing is unverified.
 
-## Build the download
-
-From the repository root, run `python3 support/scripts/package_dd1149.py`. The script packages only this app's five public files into `.build/app-zips/dd1149-generator.zip` with stable ordering and timestamps. No government PDF is bundled.
-
 ## License
 
 This app is released under the [PolyForm Noncommercial license](LICENSE), as an explicit exception to the repository's root CC BY-NC license. The government form linked above is not included in this license or package.

@@ -374,7 +374,7 @@ window.catalogItems = [
       "government-property-contract-transfer-guide"
     ],
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/dd1149-generator/",
-    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/dd1149-generator-v1.0.6/dd1149-generator.zip"
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/dd1149-generator-v1.0.7/dd1149-generator.zip"
   },
   {
     "id": "government-property-record-template-generator",

@@ -179,6 +179,26 @@ Try an app online, or download its ZIP from Releases to use it offline. The onli
 | <img src="docs/readme/icons/cpars-coordination-tracker.png" width="56" alt=""> | **CPARS Coordination Tracker**<br>Coordinate evaluations, Government outreach, department inputs, contractor responses, and follow-up in a local browser workspace.<br>[Try online](https://courtney-chapman.github.io/tools-public/apps/cpars-coordination-tracker/) · [Download](https://github.com/courtney-chapman/tools-public/releases/download/cpars-coordination-tracker-v1.0.0/cpars-coordination-tracker.html) · [Guide](https://github.com/courtney-chapman/tools-public/blob/main/apps/cpars-coordination-tracker/README.md) |
 
 </details>
+
+### AI plugins
+
+*Review contract performance records and prepare supported drafts with your AI assistant.*
+
+<details markdown="1">
+<summary><strong>See plugins for AI chatbots (1)</strong></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/howto_plugins_dark.png">
+  <img src="docs/readme/howto_plugins_light.png" width="100%" alt="How to use AI plugins in Codex or Claude Code: 1. Add the courtney-chapman/tools-public marketplace. 2. Install a plugin from the catalog. 3. Describe the task, then review the draft.">
+</picture>
+
+**Install a plugin:** Follow the [step-by-step installation guide](docs/install-plugins.md) for ChatGPT, Codex, or Claude Code. For ChatGPT, if plugin ZIP upload is available to your account, use the **Download ZIP** link beside the plugin you want below.
+
+|  |  |
+| --- | --- |
+| <img src="docs/readme/icons/cpars-response-reviewer.png" width="56" alt=""> | **CPARS Response Reviewer**<br>Review CPARS findings, contract requirements, evidence gaps, and response drafts; prepare supported contractor comments without assigning an official rating.<br><em>Try: “Review this fictional CPARS evaluation and my draft response.”</em><br>[Download ZIP](https://github.com/courtney-chapman/tools-public/releases/download/cpars-response-reviewer-v0.1.0/cpars-response-reviewer.zip) · [Release](https://github.com/courtney-chapman/tools-public/releases/tag/cpars-response-reviewer-v0.1.0) · [Source](https://github.com/courtney-chapman/tools-public/tree/main/plugins/cpars-response-reviewer) |
+
+</details>
 <!-- catalog-extra:Contracts:start -->
 
 ### Training

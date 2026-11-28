@@ -1,10 +1,34 @@
 (() => {
   const items = window.catalogItems || [];
   const formats = window.catalogFormats || [];
+  const series = window.catalogSeries || [];
+  const byId = new Map(items.map(item => [item.id, item]));
   const sections = document.getElementById('catalog-sections');
   const jumps = document.getElementById('catalog-jumps');
   const results = document.getElementById('results-line');
   const search = document.getElementById('search');
+  const relatedDialog = document.createElement('dialog');
+  relatedDialog.className = 'related-dialog';
+  relatedDialog.setAttribute('aria-labelledby', 'related-dialog-title');
+  const relatedHeader = document.createElement('div');
+  relatedHeader.className = 'related-dialog-header';
+  const relatedTitle = document.createElement('h2');
+  relatedTitle.id = 'related-dialog-title';
+  const closeRelated = document.createElement('button');
+  closeRelated.type = 'button';
+  closeRelated.className = 'related-dialog-close';
+  closeRelated.textContent = 'Close';
+  closeRelated.addEventListener('click', () => relatedDialog.close());
+  relatedHeader.append(relatedTitle, closeRelated);
+  const relatedList = document.createElement('div');
+  relatedList.className = 'related-dialog-list';
+  relatedDialog.append(relatedHeader, relatedList);
+  document.body.append(relatedDialog);
+  let relatedTrigger = null;
+  relatedDialog.addEventListener('close', () => {
+    if (relatedTrigger?.isConnected) relatedTrigger.focus();
+    relatedTrigger = null;
+  });
   const pageSize = 6;
   const state = { domain: 'All', query: '', shown: Object.fromEntries(formats.map(format => [format.id, pageSize])) };
 
@@ -25,9 +49,11 @@
     const query = normalize(state.query);
     return items.filter(item => {
       const format = formats.find(candidate => candidate.id === item.format);
-      const searchText = [item.title, item.description, item.domain, format?.label || ''].join(' ');
+      const searchText = [item.title, item.description, item.domain, format?.label || '', item.task, item.subject,
+        series.find(entry => entry.id === item.series_id)?.title || ''].join(' ');
+      const normalizedText = normalize(searchText);
       return (state.domain === 'All' || item.domain === state.domain) &&
-        (!query || normalize(searchText).includes(query));
+        (!query || query.split(' ').every(term => normalizedText.includes(term)));
     });
   }
 
@@ -41,6 +67,52 @@
       link.rel = 'noopener';
     }
     return link;
+  }
+
+  function showResource(id) {
+    const target = byId.get(id);
+    if (!target) return;
+    relatedDialog.close();
+    state.domain = 'All';
+    selectDomain();
+    state.query = target.title;
+    search.value = target.title;
+    resetShown();
+    render();
+    history.replaceState(null, '', '#resource-' + id);
+    const destination = document.getElementById('resource-' + id);
+    destination?.focus({ preventScroll: true });
+    destination?.scrollIntoView({ block: 'center' });
+  }
+
+  function openRelated(item, trigger) {
+    relatedTrigger = trigger;
+    relatedTitle.textContent = 'Related to ' + item.title;
+    relatedList.replaceChildren();
+    item.related_ids.forEach(id => {
+      const target = byId.get(id);
+      if (!target) return;
+      const link = document.createElement('a');
+      link.href = '#resource-' + id;
+      link.className = 'related-dialog-item';
+      const image = document.createElement('img');
+      image.src = target.image;
+      image.alt = '';
+      const copy = document.createElement('span');
+      const format = formats.find(entry => entry.id === target.format);
+      const type = document.createElement('small');
+      type.textContent = target.domain + ' · ' + (format?.singular || target.format);
+      const title = document.createElement('strong');
+      title.textContent = target.title;
+      copy.append(type, title);
+      link.append(image, copy);
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        showResource(id);
+      });
+      relatedList.append(link);
+    });
+    relatedDialog.showModal();
   }
 
   function promptBlock(item) {
@@ -67,6 +139,7 @@
   function card(item, format) {
     const article = document.createElement('article');
     article.className = 'tool-card';
+    article.tabIndex = -1;
     article.dataset.catalogId = item.id;
     const media = document.createElement('div');
     media.className = 'tool-media';
@@ -79,9 +152,12 @@
     content.className = 'tool-content';
     const meta = document.createElement('span');
     meta.className = 'tool-meta';
-    meta.textContent = item.domain + ' · ' + format.singular;
-    const title = document.createElement('h3');
-    title.textContent = item.title;
+    meta.textContent = item.episode ? 'Episode ' + item.episode + ' · ' + item.level :
+      item.domain + ' · ' + format.singular;
+    const title = document.createElement(format.id === 'training' ? 'h5' : 'h3');
+    const seriesTitle = series.find(entry => entry.id === item.series_id)?.title;
+    title.textContent = seriesTitle && item.title.startsWith(seriesTitle + ': ') ?
+      item.title.slice(seriesTitle.length + 2) : item.title;
     const description = document.createElement('p');
     description.className = 'tool-description';
     description.textContent = item.description;
@@ -104,8 +180,20 @@
     if (item.secondary_url && format.secondary_label) {
       actions.append(action(item.secondary_url, format.secondary_label));
     }
+    if (item.related_ids?.length) {
+      const related = document.createElement('button');
+      related.type = 'button';
+      related.className = 'related-trigger';
+      related.setAttribute('aria-label', 'Show ' + item.related_ids.length + ' related ' +
+        (item.related_ids.length === 1 ? 'resource' : 'resources') + ' for ' + item.title);
+      related.title = 'Related resources';
+      related.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l2.1-2.1a5 5 0 0 0-7.1-7.1L10.9 5M14 11a5 5 0 0 0-7.1 0l-2.1 2.1a5 5 0 0 0 7.1 7.1l1.2-1.2"/></svg><span aria-hidden="true">' + item.related_ids.length + '</span>';
+      related.addEventListener('click', () => openRelated(item, related));
+      actions.append(related);
+    }
     content.append(actions);
     if (item.starter_prompt) content.append(promptBlock(item));
+    article.id = 'resource-' + item.id;
     article.append(media, content);
     return article;
   }
@@ -151,15 +239,47 @@
       heading.append(title, instruction);
       const grid = document.createElement('div');
       grid.className = 'tool-grid';
-      const visible = Math.min(group.length, state.shown[format.id] || pageSize);
+      const visible = state.query || format.id === 'training' ? group.length :
+        Math.min(group.length, state.shown[format.id] || pageSize);
       visibleTotal += visible;
-      grid.append(...group.slice(0, visible).map(item => card(item, format)));
       section.append(heading);
       if (format.guide_template_id) {
         const template = document.getElementById(format.guide_template_id);
         if (template) section.append(template.content.cloneNode(true));
       }
-      section.append(grid);
+      if (format.id === 'training') {
+        series.forEach(seriesEntry => {
+          const episodes = group.filter(item => item.series_id === seriesEntry.id)
+            .sort((a, b) => a.episode - b.episode);
+          if (!episodes.length) return;
+          const seriesGroup = document.createElement('div');
+          seriesGroup.className = 'training-series';
+          const seriesTitle = document.createElement('h4');
+          seriesTitle.textContent = seriesEntry.title;
+          const seriesDescription = document.createElement('p');
+          seriesDescription.textContent = seriesEntry.description;
+          const seriesGrid = document.createElement('div');
+          seriesGrid.className = 'tool-grid';
+          seriesGrid.append(...episodes.map(item => card(item, format)));
+          seriesGroup.append(seriesTitle, seriesDescription, seriesGrid);
+          section.append(seriesGroup);
+        });
+        const standalone = group.filter(item => !item.series_id);
+        if (standalone.length) {
+          const standaloneGroup = document.createElement('div');
+          standaloneGroup.className = 'training-series';
+          const standaloneTitle = document.createElement('h4');
+          standaloneTitle.textContent = 'Standalone training';
+          const standaloneGrid = document.createElement('div');
+          standaloneGrid.className = 'tool-grid';
+          standaloneGrid.append(...standalone.map(item => card(item, format)));
+          standaloneGroup.append(standaloneTitle, standaloneGrid);
+          section.append(standaloneGroup);
+        }
+      } else {
+        grid.append(...group.slice(0, visible).map(item => card(item, format)));
+        section.append(grid);
+      }
       if (visible < group.length) {
         const end = document.createElement('div');
         end.className = 'browse-end';
@@ -200,6 +320,13 @@
     state.query = search.value;
     resetShown();
     render();
+  });
+  document.querySelectorAll('.demo-card[data-plugin-id]').forEach(demo => {
+    const plugin = byId.get(demo.dataset.pluginId);
+    if (!plugin || plugin.format !== 'ai-plugin') return;
+    const release = demo.querySelector('.demo-release');
+    if (release) release.href = plugin.release_url;
+    demo.querySelector('.demo-content')?.append(promptBlock(plugin));
   });
   const demoVideos = [...document.querySelectorAll('.demo-video')];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -254,6 +381,17 @@
   }
   reducedMotion.addEventListener?.('change', () => demoVideos.forEach(syncDemo));
   render();
+  if (location.hash.startsWith('#resource-')) {
+    const target = byId.get(location.hash.slice('#resource-'.length));
+    if (target) {
+      state.domain = 'All';
+      selectDomain();
+      state.query = target.title;
+      search.value = target.title;
+      render();
+      document.getElementById('resource-' + target.id)?.scrollIntoView();
+    }
+  }
   if (location.hash.startsWith('#format-')) {
     document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }

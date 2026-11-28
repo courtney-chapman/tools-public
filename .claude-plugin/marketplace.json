@@ -90,6 +90,12 @@
       "source": "./plugins/indirect-and-commercial-price-analysis-for-services-lite",
       "description": "Draft concise price analyses for company Commercial and Indirect purchases without assuming federal acquisition requirements or drafting a subcontract BID SUMMARY.",
       "category": "productivity"
+    },
+    {
+      "name": "cpars-response-reviewer",
+      "source": "./plugins/cpars-response-reviewer",
+      "description": "Assess evaluation narratives, evidence, rating support, and contractor response drafts without assigning an official rating.",
+      "category": "productivity"
     }
   ]
 }

@@ -462,5 +462,15 @@ window.catalogItems = [
     "format": "training",
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/anatomy-of-a-government-contract/",
     "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/anatomy-of-a-government-contract-v1.0.0/anatomy-of-a-government-contract.zip"
+  },
+  {
+    "id": "architecture-of-risk",
+    "title": "Beyond the Signature: The Architecture of Risk",
+    "description": "Explore how federal government contract types distribute financial risk, establish payment arrangements, shape contractor incentives, and influence organizational responsibilities through animated comparisons of the same project under different contractual arrangements.",
+    "image": "assets/thumbs/thumb_architecture-of-risk.png",
+    "domain": "Contracts",
+    "format": "training",
+    "primary_url": "https://courtney-chapman.github.io/tools-public/apps/architecture-of-risk/",
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/architecture-of-risk-v1.0.0/architecture-of-risk.zip"
   }
 ];

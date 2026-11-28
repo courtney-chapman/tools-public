@@ -190,6 +190,12 @@ deterministic ZIP contains only the approved self-contained `index.html`;
 the public guide and license remain alongside it in the repository. The
 release image is stored separately from the app ZIP.
 
+Build the Beyond the Signature: The Architecture of Risk training download with
+`python3 support/scripts/package_architecture_of_risk.py`. Its deterministic
+ZIP contains only the approved self-contained `index.html`; the public guide
+and license remain alongside it in the repository. The release image is
+stored separately from the app ZIP.
+
 ## Release presentation
 
 Build the Weighted Guidelines Calculator download with

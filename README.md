@@ -185,7 +185,7 @@ Try an app online, or download its ZIP from Releases to use it offline. The onli
 *Review contract performance records and prepare supported drafts with your AI assistant.*
 
 <details markdown="1">
-<summary><strong>See plugins for AI chatbots (1)</strong></summary>
+<summary><strong>See plugins for AI chatbots (2)</strong></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/howto_plugins_dark.png">
@@ -197,6 +197,7 @@ Try an app online, or download its ZIP from Releases to use it offline. The onli
 |  |  |
 | --- | --- |
 | <img src="docs/readme/icons/cpars-response-reviewer.png" width="56" alt=""> | **CPARS Response Reviewer**<br>Review CPARS findings, contract requirements, evidence gaps, and response drafts; prepare supported contractor comments without assigning an official rating.<br><em>Try: “Review this fictional CPARS evaluation and my draft response.”</em><br>[Download ZIP](https://github.com/courtney-chapman/tools-public/releases/download/cpars-response-reviewer-v0.1.0/cpars-response-reviewer.zip) · [Release](https://github.com/courtney-chapman/tools-public/releases/tag/cpars-response-reviewer-v0.1.0) · [Source](https://github.com/courtney-chapman/tools-public/tree/main/plugins/cpars-response-reviewer) |
+| <img src="docs/readme/icons/prime-contract-negotiation-preparation-assistant.png" width="56" alt=""> | **Prime Contract Negotiation Preparation Assistant**<br>Prepare evidence-based prime-contract negotiation positions, compare conditional trade-offs, and draft internal or approved external discussion materials.<br><em>Try: “Review our proposed lower price in exchange for narrower technical scope and a later delivery date.”</em><br>[Download ZIP](https://github.com/courtney-chapman/tools-public/releases/download/prime-contract-negotiation-preparation-assistant-v0.1.0/prime-contract-negotiation-preparation-assistant.zip) · [Release](https://github.com/courtney-chapman/tools-public/releases/tag/prime-contract-negotiation-preparation-assistant-v0.1.0) · [Source](https://github.com/courtney-chapman/tools-public/tree/main/plugins/prime-contract-negotiation-preparation-assistant) |
 
 </details>
 <!-- catalog-extra:Contracts:start -->

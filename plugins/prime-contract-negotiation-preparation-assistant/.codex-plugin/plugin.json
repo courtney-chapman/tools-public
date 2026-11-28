@@ -1,0 +1,31 @@
+{
+  "name": "prime-contract-negotiation-preparation-assistant",
+  "version": "0.1.0",
+  "description": "Prepare evidence-based federal prime-contract negotiation positions and internal or sanitized discussion materials.",
+  "author": {
+    "name": "courtney-chapman",
+    "url": "https://github.com/courtney-chapman"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Prime Contract Negotiation",
+    "shortDescription": "Prime negotiation preparation",
+    "longDescription": "Prepare evidence-based federal prime-contract negotiation positions and internal or sanitized discussion materials.",
+    "developerName": "courtney-chapman",
+    "category": "Productivity",
+    "capabilities": [
+      "Web Search"
+    ],
+    "defaultPrompt": [
+      "Prepare an internal negotiation memorandum for this prime-contract modification.",
+      "Review these proposed schedule and price concessions and identify dependencies.",
+      "Draft a Government-facing discussion outline from these approved talking points."
+    ],
+    "websiteURL": "https://github.com/courtney-chapman",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  },
+  "homepage": "https://github.com/courtney-chapman/tools-public/tree/main/plugins/prime-contract-negotiation-preparation-assistant",
+  "repository": "https://github.com/courtney-chapman/tools-public",
+  "license": "CC-BY-NC-4.0"
+}

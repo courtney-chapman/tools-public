@@ -1,0 +1,9 @@
+{
+  "name": "prime-contract-negotiation-preparation-assistant",
+  "version": "0.1.0",
+  "description": "Prepare evidence-based federal prime-contract negotiation positions and internal or sanitized discussion materials.",
+  "author": {"name": "courtney-chapman"},
+  "homepage": "https://github.com/courtney-chapman",
+  "repository": "https://github.com/courtney-chapman/tools-public",
+  "license": "CC-BY-NC-4.0"
+}

@@ -475,7 +475,8 @@ window.catalogItems = [
     "domain": "Government Property",
     "format": "ai-plugin",
     "related_ids": [
-      "dd1149-generator"
+      "dd1149-generator",
+      "one-asset-three-identities"
     ],
     "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-contract-transfer-guide-v0.1.3/government-property-contract-transfer-guide.zip",
     "starter_prompt": "Our fictional team wants to use a Government-owned test unit accountable to Contract A on Contract B next month. It will stay in the same lab, and no approval or contract modification is on file. Explain why physical location does not settle accountability, what authorization and record changes need confirmation, and who must decide before use.",
@@ -493,7 +494,8 @@ window.catalogItems = [
     "format": "ai-plugin",
     "related_ids": [
       "government-property-record-template-generator",
-      "physical-inventory-count-sheet-generator"
+      "physical-inventory-count-sheet-generator",
+      "when-property-disappears"
     ],
     "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-ltdd-relief-letter-generator-v0.1.4/government-property-ltdd-relief-letter-generator.zip",
     "starter_prompt": "Review this fictional LTDD case before drafting a relief letter. A Government-furnished laptop on Contract A was last inventoried March 15, its custodian changed April 2, and it was reported missing May 10. We have the inventory signoff but no transfer acknowledgment or search record. Separate known facts from assumptions, identify the most important evidence gaps, and outline what can be said now.",

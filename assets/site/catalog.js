@@ -740,6 +740,22 @@ window.catalogItems = [
     "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/prime-contract-negotiation-preparation-assistant-v0.1.0"
   },
   {
+    "id": "performance-on-the-record",
+    "title": "Beyond the Signature: Performance on the Record",
+    "description": "Explore how everyday contract performance becomes an official Government evaluation through an animated walkthrough of CPARS applicability, evaluation timelines, performance factors, rating criteria, cross-functional responsibilities, supporting evidence, contractor responses, and future past performance considerations.",
+    "image": "assets/thumbs/thumb_performance-on-the-record.png",
+    "task": "learn contracts",
+    "subject": "CPARS",
+    "domain": "Contracts",
+    "format": "training",
+    "related_ids": [],
+    "series_id": "beyond-the-signature",
+    "episode": 3,
+    "level": "Specialized",
+    "primary_url": "https://courtney-chapman.github.io/tools-public/apps/performance-on-the-record/",
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/performance-on-the-record-v1.0.0/performance-on-the-record.html"
+  },
+  {
     "id": "journey-of-title",
     "title": "Acquisition to Disposition: The Journey of Title",
     "description": "Follow the same piece of equipment through different federal contracting arrangements and discover how acquisition, contract type, financing, acceptance, and contractual terms affect legal ownership, title vesting, and Government property accountability.",

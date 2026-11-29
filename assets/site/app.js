@@ -44,7 +44,7 @@
     });
   }
 
-  function filteredItems() {
+  function filteredItems(domain = state.domain) {
     const normalize = value => value.toLocaleLowerCase().replace(/[‐‑‒–—-]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
     const query = normalize(state.query);
     return items.filter(item => {
@@ -52,7 +52,7 @@
       const searchText = [item.title, item.description, item.domain, format?.label || '', item.task, item.subject,
         series.find(entry => entry.id === item.series_id)?.title || ''].join(' ');
       const normalizedText = normalize(searchText);
-      return (state.domain === 'All' || item.domain === state.domain) &&
+      return (domain === 'All' || item.domain === domain) &&
         (!query || query.split(' ').every(term => normalizedText.includes(term)));
     });
   }
@@ -207,12 +207,28 @@
       const empty = document.createElement('div');
       empty.className = 'empty-state';
       const title = document.createElement('strong');
-      title.textContent = 'No solutions found';
+      title.textContent = state.domain === 'All' ? 'No solutions found' : 'No matches in ' + state.domain;
+      const hasOtherMatches = state.domain !== 'All' && state.query.trim() && filteredItems('All').length;
       const hint = document.createElement('span');
-      hint.textContent = 'Try a different search or choose another collection.';
+      hint.textContent = hasOtherMatches ? 'This search has matches in another collection.' :
+        'Try a different search or choose another collection.';
       empty.append(title, hint);
+      if (hasOtherMatches) {
+        const searchAll = document.createElement('button');
+        searchAll.type = 'button';
+        searchAll.className = 'button button-outline';
+        searchAll.textContent = 'Search all collections';
+        searchAll.addEventListener('click', () => {
+          state.domain = 'All';
+          resetShown();
+          selectDomain();
+          render();
+          search.focus();
+        });
+        empty.append(searchAll);
+      }
       sections.append(empty);
-      results.textContent = 'No matching solutions';
+      results.textContent = 'No matching solutions' + (state.domain === 'All' ? '' : ' in ' + state.domain);
       return;
     }
     jumps.hidden = false;
@@ -298,7 +314,8 @@
       sections.append(section);
     });
     results.textContent = 'Showing ' + visibleTotal + ' of ' + matches.length + ' ' +
-      (matches.length === 1 ? 'solution' : 'solutions');
+      (matches.length === 1 ? 'solution' : 'solutions') +
+      (state.domain === 'All' ? '' : ' in ' + state.domain);
   }
 
   document.querySelectorAll('[data-filter-domain]').forEach(button => button.addEventListener('click', () => {

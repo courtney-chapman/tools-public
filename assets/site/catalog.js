@@ -758,7 +758,7 @@ window.catalogItems = [
   {
     "id": "journey-of-title",
     "title": "Acquisition to Disposition: The Journey of Title",
-    "description": "Follow the same piece of equipment through different federal contracting arrangements and discover how acquisition, contract type, financing, acceptance, and contractual terms affect legal ownership, title vesting, and Government property accountability.",
+    "description": "See how acquisition and contract terms affect who owns an asset and how it is accounted for.",
     "image": "assets/thumbs/thumb_journey-of-title.png",
     "task": "track property",
     "subject": "government property",
@@ -774,13 +774,15 @@ window.catalogItems = [
   {
     "id": "one-asset-three-identities",
     "title": "Acquisition to Disposition: One Asset, Three Identities",
-    "description": "Follow one Government-owned asset through changes in location, custody, authorized use, and contractual accountability to understand why moving property is not the same as transferring it.",
+    "description": "See why moving a Government-owned asset does not transfer its contract accountability.",
     "image": "assets/thumbs/thumb_one-asset-three-identities.png",
     "task": "transfer property",
     "subject": "property accountability",
     "domain": "Government Property",
     "format": "training",
-    "related_ids": [],
+    "related_ids": [
+      "government-property-contract-transfer-guide"
+    ],
     "series_id": "acquisition-to-disposition",
     "episode": 2,
     "level": "Specialized",
@@ -790,13 +792,15 @@ window.catalogItems = [
   {
     "id": "when-property-disappears",
     "title": "Acquisition to Disposition: When Property Disappears",
-    "description": "Follow a missing Government asset through discrepancy identification, investigation, reporting, liability considerations, corrective actions, and relief of stewardship to understand how property accountability is resolved.",
+    "description": "Follow a missing Government asset from discovery and reporting through investigation and resolution.",
     "image": "assets/thumbs/thumb_when-property-disappears.png",
     "task": "report property loss",
     "subject": "property accountability",
     "domain": "Government Property",
     "format": "training",
-    "related_ids": [],
+    "related_ids": [
+      "government-property-ltdd-relief-letter-generator"
+    ],
     "series_id": "acquisition-to-disposition",
     "episode": 3,
     "level": "Specialized",
@@ -806,7 +810,7 @@ window.catalogItems = [
   {
     "id": "where-did-the-material-go",
     "title": "Acquisition to Disposition: Where Did the Material Go?",
-    "description": "Follow a population of Government material through issuance, consumption, incorporation, residual inventory, scrap, and disposition to understand how physical transformation affects property accountability.",
+    "description": "Track Government material through use, remaining inventory, scrap, and disposition.",
     "image": "assets/thumbs/thumb_where-did-the-material-go.png",
     "task": "inventory property",
     "subject": "government property",

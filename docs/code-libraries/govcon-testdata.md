@@ -2,7 +2,7 @@
 
 GovCon Test Data creates fictional, connected contractor records on your computer. It does not need an account, a server, or a runtime package dependency. You need Python 3.11 or newer.
 
-## Download and install on macOS or Linux
+## Download and install on macOS
 
 1. In Terminal, check Python: `python3.11 --version`. If that command is unavailable, install Python 3.11 or newer first.
 2. Open the [GovCon Test Data v1.0.0 release](https://github.com/courtney-chapman/tools-public/releases/tag/govcon-testdata-v1.0.0). Under **Assets**, download `govcon_testdata-1.0.0-py3-none-any.whl` to your Downloads folder.
@@ -32,9 +32,15 @@ GovCon Test Data creates fictional, connected contractor records on your compute
 
    A successful validation prints `[]`. The generated files are in `~/govcon-example-01`. Use a new output folder for another run; the tool will not overwrite an existing one.
 
-If you have Python 3.12 or 3.13, replace `python3.11` in the first and third steps with your installed command. The remaining commands use the environment you created.
+This release has been tested on macOS with Python 3.11 and 3.13. If you have Python 3.13, replace `python3.11` in the first and third steps with `python3.13`. The remaining commands use the environment you created.
 
-On Windows, use `py -3.11 -m venv govcon-testdata-venv` to create the environment. In PowerShell, install the downloaded wheel with `.\govcon-testdata-venv\Scripts\python.exe -m pip install .\Downloads\govcon_testdata-1.0.0-py3-none-any.whl`, then run `.\govcon-testdata-venv\Scripts\govcon-testdata.exe` with the `generate` and `validate` options shown above. Run these commands from your home folder, or adjust the paths to where you saved the wheel and environment.
+## Remove the example
+
+When you are finished, delete `govcon-example-01` from your home folder. To uninstall the package and its isolated environment, delete `govcon-testdata-venv` from your home folder. These steps remove only the folders you created above; keep any generated files you want to retain first.
+
+## Download formats
+
+Install the `.whl` file from the release. GitHub’s automatic **Source code (zip)** and **Source code (tar.gz)** links contain the shared tools website repository and are not Python installers.
 
 ## Data size and rights
 

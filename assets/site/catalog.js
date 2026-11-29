@@ -836,6 +836,6 @@ window.catalogItems = [
     "format": "python-package",
     "related_ids": [],
     "primary_url": "https://github.com/courtney-chapman/tools-public/blob/main/docs/code-libraries/govcon-testdata.md",
-    "requirements": "Python 3.11 or newer. Commercial use of the generator requires permission."
+    "requirements": "Python 3.11 or newer."
   }
 ];

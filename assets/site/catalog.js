@@ -742,7 +742,7 @@ window.catalogItems = [
   {
     "id": "performance-on-the-record",
     "title": "Beyond the Signature: Performance on the Record",
-    "description": "Explore how everyday contract performance becomes an official Government evaluation through an animated walkthrough of CPARS applicability, evaluation timelines, performance factors, rating criteria, cross-functional responsibilities, supporting evidence, contractor responses, and future past performance considerations.",
+    "description": "Explore how everyday contract performance becomes an official Government evaluation through an animated walkthrough of CPARS.",
     "image": "assets/thumbs/thumb_performance-on-the-record.png",
     "task": "learn contracts",
     "subject": "CPARS",

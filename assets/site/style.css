@@ -23,6 +23,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.collection-card,.tool-card{transition:none}}
 
 /* Compact collection navigation and catalog controls. */
+.collections-intro{max-width:780px;margin:0 0 30px;color:#435e73;font-size:1.06rem;line-height:1.65}
 .collections-section .section-heading{margin-bottom:20px}
 .collection-card{min-height:190px}
 .collection-card:before{top:20px;left:22px;width:28px}

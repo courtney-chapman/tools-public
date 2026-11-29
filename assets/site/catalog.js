@@ -770,5 +770,21 @@ window.catalogItems = [
     "level": "Specialized",
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/one-asset-three-identities/",
     "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/one-asset-three-identities-v1.0.0/one-asset-three-identities.zip"
+  },
+  {
+    "id": "when-property-disappears",
+    "title": "Acquisition to Disposition: When Property Disappears",
+    "description": "Follow a missing Government asset through discrepancy identification, investigation, reporting, liability considerations, corrective actions, and relief of stewardship to understand how property accountability is resolved.",
+    "image": "assets/thumbs/thumb_when-property-disappears.png",
+    "task": "report property loss",
+    "subject": "property accountability",
+    "domain": "Government Property",
+    "format": "training",
+    "related_ids": [],
+    "series_id": "acquisition-to-disposition",
+    "episode": 3,
+    "level": "Specialized",
+    "primary_url": "https://courtney-chapman.github.io/tools-public/apps/when-property-disappears/",
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/when-property-disappears-v1.0.0/when-property-disappears.zip"
   }
 ];

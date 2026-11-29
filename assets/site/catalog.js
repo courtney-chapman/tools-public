@@ -754,5 +754,21 @@ window.catalogItems = [
     "level": "Foundational",
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/journey-of-title/",
     "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/journey-of-title-v1.0.0/journey-of-title.zip"
+  },
+  {
+    "id": "one-asset-three-identities",
+    "title": "Acquisition to Disposition: One Asset, Three Identities",
+    "description": "Follow one Government-owned asset through changes in location, custody, authorized use, and contractual accountability to understand why moving property is not the same as transferring it.",
+    "image": "assets/thumbs/thumb_one-asset-three-identities.png",
+    "task": "transfer property",
+    "subject": "property accountability",
+    "domain": "Government Property",
+    "format": "training",
+    "related_ids": [],
+    "series_id": "acquisition-to-disposition",
+    "episode": 2,
+    "level": "Specialized",
+    "primary_url": "https://courtney-chapman.github.io/tools-public/apps/one-asset-three-identities/",
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/one-asset-three-identities-v1.0.0/one-asset-three-identities.zip"
   }
 ];

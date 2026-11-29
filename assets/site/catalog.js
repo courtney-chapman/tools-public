@@ -25,8 +25,8 @@ window.catalogFormats = [
   },
   {
     "id": "python-package",
-    "label": "Python Packages",
-    "singular": "Python package",
+    "label": "Code Libraries",
+    "singular": "Code library",
     "instruction": "Review the package requirements and setup steps before installing.",
     "primary_label": "View Python setup"
   },
@@ -824,5 +824,18 @@ window.catalogItems = [
     "level": "Specialized",
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/where-did-the-material-go/",
     "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/where-did-the-material-go-v1.0.0/where-did-the-material-go.zip"
+  },
+  {
+    "id": "govcon-testdata",
+    "title": "GovCon Test Data",
+    "description": "Generate connected fictional contractor records for testing procurement, property, inventory, contracts, and financial workflows.",
+    "image": "assets/thumbs/thumb_govcon-testdata.png",
+    "task": "generate test data",
+    "subject": "synthetic data",
+    "domain": "Government Property",
+    "format": "python-package",
+    "related_ids": [],
+    "primary_url": "https://github.com/courtney-chapman/tools-public/blob/main/docs/code-libraries/govcon-testdata.md",
+    "requirements": "Python 3.11 or newer."
   }
 ];

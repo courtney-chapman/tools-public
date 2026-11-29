@@ -786,5 +786,21 @@ window.catalogItems = [
     "level": "Specialized",
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/when-property-disappears/",
     "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/when-property-disappears-v1.0.0/when-property-disappears.zip"
+  },
+  {
+    "id": "where-did-the-material-go",
+    "title": "Acquisition to Disposition: Where Did the Material Go?",
+    "description": "Follow a population of Government material through issuance, consumption, incorporation, residual inventory, scrap, and disposition to understand how physical transformation affects property accountability.",
+    "image": "assets/thumbs/thumb_where-did-the-material-go.png",
+    "task": "inventory property",
+    "subject": "government property",
+    "domain": "Government Property",
+    "format": "training",
+    "related_ids": [],
+    "series_id": "acquisition-to-disposition",
+    "episode": 4,
+    "level": "Specialized",
+    "primary_url": "https://courtney-chapman.github.io/tools-public/apps/where-did-the-material-go/",
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/where-did-the-material-go-v1.0.0/where-did-the-material-go.zip"
   }
 ];

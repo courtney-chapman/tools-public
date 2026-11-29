@@ -25,8 +25,8 @@ window.catalogFormats = [
   },
   {
     "id": "python-package",
-    "label": "Python Packages",
-    "singular": "Python package",
+    "label": "Code Libraries",
+    "singular": "Code library",
     "instruction": "Review the package requirements and setup steps before installing.",
     "primary_label": "View Python setup"
   },

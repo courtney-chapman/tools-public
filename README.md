@@ -1,3 +1,5 @@
+[![Solutions for government contractors: browser apps, AI plugins, learning and code libraries for procurement, property and contracts. Explore the tools.](docs/readme/readme_hero.png)](https://courtney-chapman.github.io/tools-public/)
+
 ![Solutions for Government Contractors](docs/readme/social_preview.png)
 
 ---

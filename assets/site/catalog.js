@@ -50,6 +50,12 @@ window.catalogSeries = [
     "title": "Beyond the Signature",
     "description": "Explore contract structure, risk, and performance through animated lessons.",
     "level": "Foundational contract concepts, followed by specialized topics."
+  },
+  {
+    "id": "acquisition-to-disposition",
+    "title": "Acquisition to Disposition",
+    "description": "Follow Government property through ownership, custody, material accountability, and loss resolution.",
+    "level": "Foundational property concepts, followed by specialized accountability scenarios."
   }
 ];
 window.catalogItems = [
@@ -732,5 +738,21 @@ window.catalogItems = [
     "starter_prompt": "For a fictional prime-contract modification, our current proposal offers delivery in 10 weeks. The Government asked us to review the price but gave no target. Contracts has not approved a lower price or later date. Compare three conditional approaches that link price, schedule, scope, and acceptance; identify the evidence and approvals needed without inventing a concession.",
     "expected_result": "Conditional negotiation packages with distinct give/get terms, trade-offs, evidence gaps, and approval questions; no unsupported price target.",
     "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/prime-contract-negotiation-preparation-assistant-v0.1.0"
+  },
+  {
+    "id": "journey-of-title",
+    "title": "Acquisition to Disposition: The Journey of Title",
+    "description": "Follow the same piece of equipment through different federal contracting arrangements and discover how acquisition, contract type, financing, acceptance, and contractual terms affect legal ownership, title vesting, and Government property accountability.",
+    "image": "assets/thumbs/thumb_journey-of-title.png",
+    "task": "track property",
+    "subject": "government property",
+    "domain": "Government Property",
+    "format": "training",
+    "related_ids": [],
+    "series_id": "acquisition-to-disposition",
+    "episode": 1,
+    "level": "Foundational",
+    "primary_url": "https://courtney-chapman.github.io/tools-public/apps/journey-of-title/",
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/journey-of-title-v1.0.0/journey-of-title.zip"
   }
 ];

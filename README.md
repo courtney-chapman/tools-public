@@ -1,3 +1,11 @@
 ![Solutions for Government Contractors](docs/readme/social_preview.png)
 
-**[Visit the solutions website](https://courtney-chapman.github.io/tools-public/)**
+---
+
+Spend less time sorting records, regulations, and compliance requirements.
+
+Make defensible buys, account for assets, and prepare audit-ready documents—without another enterprise system.
+
+- [Solutions for Government Contractors](https://courtney-chapman.github.io/tools-public/) — apps and AI tools for procurement, government property, and contracts.
+
+---

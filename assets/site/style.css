@@ -23,6 +23,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.collection-card,.tool-card{transition:none}}
 
 /* Compact collection navigation and catalog controls. */
+.empty-state span{display:block}.empty-state .button{margin-top:16px}
 .collections-intro{margin:0 0 30px;color:#435e73;font-size:1.06rem;line-height:1.65}
 .collections-section .section-heading{margin-bottom:20px}
 .collection-card{min-height:190px}
@@ -46,7 +47,7 @@
 @media(max-width:760px){.browse-heading{display:block}.browse-controls{flex-wrap:wrap}.results-toolbar .search-box{width:min(330px,100%)}}
 @media(max-width:600px){.collection-card,.collection-body{min-height:170px}.collection-body{grid-template-rows:2.7rem minmax(0,1fr) auto;padding:34px 22px 18px}.browse-controls{align-items:flex-start}.results-toolbar{flex-direction:column-reverse;align-items:stretch}.results-toolbar .search-box{width:100%}}
 @media(max-width:600px){.format-filter[open]{width:100%}.format-options{position:static;width:100%;margin-top:8px;box-shadow:none}}
-@media(max-width:600px){.browse-controls{min-width:0}.browse-controls .filter-row{width:100%;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.browse-controls .filter{flex:none;white-space:nowrap}}
+@media(max-width:600px){.browse-controls{min-width:0}.browse-controls .filter-row{width:100%;min-width:0;flex-wrap:wrap}.browse-controls .filter{flex:none;white-space:nowrap}}
 
 .footer-role{display:block;margin-top:3px;color:#9cb4c7;font-size:.82rem;font-weight:500}
 

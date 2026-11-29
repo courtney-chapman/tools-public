@@ -17,8 +17,8 @@ window.catalogFormats = [
   },
   {
     "id": "training",
-    "label": "Training",
-    "singular": "Training",
+    "label": "Learning",
+    "singular": "Learning",
     "instruction": "Watch a narrated walkthrough online, or download it to watch offline.",
     "primary_label": "Watch",
     "secondary_label": "Download"

@@ -97,7 +97,7 @@ window.catalogItems = [
     "domain": "Procurement",
     "format": "browser-app",
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/consent-to-subcontract/",
-    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/consent-to-subcontract-v1.0.3/consent-to-subcontract.zip"
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/consent-to-subcontract-v1.0.4/consent-to-subcontract.zip"
   },
   {
     "id": "make-or-buy-decision",
@@ -112,7 +112,7 @@ window.catalogItems = [
       "make-or-buy-analysis-reviewer"
     ],
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/make-or-buy-decision/",
-    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/make-or-buy-decision-v1.0.3/make-or-buy-decision.zip"
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/make-or-buy-decision-v1.0.4/make-or-buy-decision.zip"
   },
   {
     "id": "individual-subcontracting-plan-builder",
@@ -142,7 +142,7 @@ window.catalogItems = [
       "far-compliant-commercial-item-determination"
     ],
     "primary_url": "https://courtney-chapman.github.io/tools-public/apps/commercial-item-determination/",
-    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/commercial-item-determination-v1.0.3/commercial-item-determination.zip"
+    "secondary_url": "https://github.com/courtney-chapman/tools-public/releases/download/commercial-item-determination-v1.0.4/commercial-item-determination.zip"
   },
   {
     "id": "supplier-performance-evaluation",

@@ -1,5 +1,12 @@
 # Approved language, corrections, and examples
 
+Apply the task mode, authorship and final-follow-up rules in SKILL.md first.
+The detailed checks below apply to the requested analysis. Examples supply
+wording and structure only. A rewrite preserves confirmed facts and decisions.
+Keep the format and analytical detail while using implied first-person
+authorship throughout the actual deliverable.
+
+
 # 13. Approved Language Bank
 
 These are wording examples, not automatic findings. Use a favorable finding
@@ -58,7 +65,7 @@ Price reasonableness for [requirement] is not established because the price
 comparison does not resolve the material difference in [specific scope].
 
 Put the exact action needed to resolve that gap only in final Procurement
-actions. Never reopen buyer-confirmed facts or confirmed file contents.
+follow-up details. Never reopen buyer-confirmed facts or confirmed file contents.
 
 ## Insufficient support
 
@@ -101,16 +108,12 @@ The remaining action resolves a specific pricing gap. Saving or reorganizing
 quotes is not a price-analysis action. Place Notes and any other commentary
 before the final Procurement follow-up details section, with nothing after it.
 
-## Bad: Reclassifying Attempted Competition as Non-Competitive
+## Preserve an established company classification
 
-Wrong:
-Competition Type: Noncompetitive reseller channel.
-
-Correct:
-Competition Type: Attempted Competition – Publicly Available Pricing / Authorized Government Reseller.
-
-Reason:
-If the user states Attempted Competition and documents public pricing, limited reseller availability, or only one response, preserve that classification unless facts clearly conflict.
+When Attempted Competition is supplied under an applicable company definition,
+preserve it and describe the actual solicitation or research. If no label is
+supplied, describe activity without inventing company policy. A single response
+does not itself establish that sourcing was intentionally limited.
 
 ## Bad: Treating public website pricing as a vendor quote
 
@@ -222,11 +225,11 @@ No negotiations occurred because the comparable published pricing supported the 
 
 ### Award Recommendation
 
-Award to Supplier A for 10 adapters at $800.00 is recommended as best value based on price.
+Recommend award to Supplier A for 10 adapters at $800.00 based on price.
 
 ### Conclusion
 
-Supplier A's $800.00 price is considered fair and reasonable.
+Determined Supplier A's $800.00 price fair and reasonable.
 
 ## Notes
 
@@ -266,12 +269,11 @@ No negotiations occurred because the competitive prices and schedule supported s
 
 ### Award Recommendation
 
-Award to Supplier B for 10 brackets at $1,050.00 is recommended as best value
-considering price and delivery.
+Recommend award to Supplier B for 10 brackets at $1,050.00 considering price and delivery.
 
 ### Conclusion
 
-Supplier B's $1,050.00 price is considered fair and reasonable.
+Determined Supplier B's $1,050.00 price fair and reasonable.
 
 ## Notes
 

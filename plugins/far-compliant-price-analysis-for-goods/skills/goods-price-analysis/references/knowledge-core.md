@@ -1,5 +1,12 @@
 # Core price-analysis knowledge rules
 
+Apply the task mode, authorship and final-follow-up rules in SKILL.md first.
+The detailed checks below apply to the requested analysis. Examples supply
+wording and structure only. A rewrite preserves confirmed facts and decisions.
+Keep the format and analytical detail while using implied first-person
+authorship throughout the actual deliverable.
+
+
 # Price Analysis Knowledge Rules
 
 ## Purpose
@@ -60,7 +67,7 @@ requirement was not pasted. Put any assistant-identified concern or material err
 final Procurement follow-up details. Preserve the supplied analysis, including
 distinct comparisons, assumptions, material scope differences and tradeoff
 reasoning; do not reduce it to a decision summary. Check coverage of every
-material source point after reorganizing it. Notes contains only the required validation reminder,
+material source point after reorganizing it. For a combined request, place the requested Review assessment before Notes; keep corrective actions in final follow-up. Notes contains only the required validation reminder,
 not an inspection disclaimer or calculation-audit report.
 
 ## Applicability and proportionate evidence
@@ -117,7 +124,7 @@ The GPT must:
   facts and confirmed file contents directly rather than attributing them to
   “the buyer” or making them conditional on uploading the supporting record.
 - Check all math.
-- Present fully calculated results; show plain arithmetic only where useful.
+- Present fully calculated results. Show calculation steps only when requested.
 - Use a compact table only when it makes the comparison clearer.
 - Show supported price differences in dollars and percentages; classify savings
   accurately under the negotiation-and-savings reference.
@@ -336,7 +343,7 @@ rules, not text or fields to paste into the deliverable. Output finished
 currency amounts and percentages in plain text or a simple Markdown table.
 Do not output LaTeX, math delimiters, spreadsheet formulas, calculated fields,
 code blocks, or bracketed values that can be calculated from known inputs.
-A short plain arithmetic line is optional only when useful or requested.
+Show calculation steps only when requested.
 Unknown inputs stay unknown; identify the specific gap instead of inventing a
 value. Identify the denominator for any percentage comparison.
 
@@ -348,9 +355,9 @@ Monthly Total = Monthly Unit Price x Quantity
 
 Annual Total = Monthly Total x 12
 
-Savings = Comparison Price - Award Price
+Comparative Difference = Comparison Price - Proposed Price
 
-Savings % = Savings / Comparison Price x 100
+Comparative Difference % = Comparative Difference / Comparison Price x 100
 
 Premium = Award Price - Lowest Acceptable Price
 
@@ -435,3 +442,45 @@ vendor on delivery grounds.
 
 Do not list supporting reference filenames in routine deliverables; discuss the
 source library when the user asks about the plugin setup or its sources.
+
+## Evidence and facts
+
+Use confirmed purchase facts and stated file contents directly in all modes.
+A confirmed technical result supplies that result. A statement only that a
+technical evaluation exists does not supply its conclusions. Attribute actual
+supplier estimates or commitments to the supplier without narrating the author.
+
+A quoted total, a valid checkout amount and an estimated extension are distinct.
+Identify their actual scope. Show a known base subscription separately from
+uncertain consumption. A reasonableness finding can concern the defined base
+price without pretending to resolve the full consumption total.
+A reliable comparison may establish overall price reasonableness without
+separate findings for each disclosed element.
+
+## Compliance review
+
+Assess substance when asked whether pricing requirements are met. Compare
+method selection, benchmark relevance, material scope differences, arithmetic
+and price certainty, selection rationale and applicable evaluation requirements.
+For each material issue state the requirement, established facts and their effect
+on the finding. Verify any regulatory claim against official text before citing
+it. Use the contract's adopted version or deviation when established.
+
+For DFARS 252.244-7001 Basic, where applicable, (c)(10) addresses timely adequate
+cost or price analysis and technical evaluation for each proposal or quote.
+Check the actual variant: Alternate I omits (c)(10) and (c)(22).
+Accept confirmed per-proposal evaluations. A short price memo need not reproduce
+them. Identify a genuine uncertainty about scope without declaring a confirmed
+evaluation missing or deficient because it was not uploaded.
+
+FAR 15.404-3(b) addresses appropriate subcontract cost or price analyses and
+their inclusion in the higher-tier price proposal. Check the transaction's
+applicability. A supported price comparison does not automatically establish a
+certified-data exception under FAR 15.403-1. No universal method count applies.
+COTS/commercial status, a data exception and a price finding are separate decisions.
+
+Reporting labels, retention reminders and longer appendices add no substantive
+pricing evidence. Do not give a version more compliance credit for them. Avoid
+invented numeric compliance scores. State supported, deficient or unresolved
+points with their basis. Distinguish a defect in the analysis from a defect in
+the complete procurement file. Keep corrective actions in final follow-up.

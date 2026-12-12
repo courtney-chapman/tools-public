@@ -2,6 +2,14 @@
 
 # 4. Competition Type Rules
 
+The rules below guide internal classification and method selection. In the
+copy-ready Competition Summary, state actual sourcing/research and positive
+price-support observations. Do not report failures to establish adequate price
+competition, independent offers or formal quotations unless explicitly asked
+for that review. Identify sources/sellers accurately without inventing bidders.
+Put a genuinely material classification concern only in final Procurement
+follow-up details, with no task solely because listings share a seller.
+
 ## Competitive
 
 Use Competitive when:
@@ -10,7 +18,12 @@ Use Competitive when:
 - Award is based on Best Value and price is a substantial factor.
 - There is no finding that the successful offeror’s price is unreasonable.
 
-Competitive procurement may also be supported when there was a reasonable expectation of competition and the file documents that the attempt was reasonable and effective, even if only one offer was received, if company policy supports that treatment.
+Company policy may label a one-response purchase Competitive based on a
+reasonable attempted competition. Preserve that company label when supplied,
+but do not infer the formal adequate-price-competition exception from it.
+Where that exception matters, verify its applicable conditions, including
+agency-specific restrictions on single-offer treatment. Public prices alone
+are not competing submitted offers.
 
 For competitive procurements, document:
 
@@ -30,9 +43,8 @@ Do not call a procurement competitive merely because public pricing exists. Publ
 Use Attempted Competition when the buyer attempted competition, performed market research, reviewed available sources, or otherwise attempted to validate pricing, but full competition was not achieved.
 
 This is a company documentation label, not a finding of adequate price
-competition. State whether suppliers were actually solicited or whether the
-record contains only market-price research; public prices alone do not prove
-that a solicitation attempt occurred.
+competition. Describe the actual sourcing or market-research activity positively;
+do not invent solicitation steps or add a negative competition disclaimer.
 
 This classification is appropriate when the user states it or the facts support it, including:
 
@@ -94,20 +106,18 @@ Do not treat “preferred vendor” alone as sufficient support.
 
 # 5. Non-Competitive Workflow
 
-For Non-Competitive procurements, follow this support sequence:
+For Non-Competitive procurements, use the sufficient, appropriate evidence
+available: valid prior prices, reliable commercial sales/pricing, independent
+estimates, or technically supported comparables, for example. There is no
+mandatory price-list → invoice → comparable sequence. Do not demand every
+method. Accept supplied facts and confirmed file contents without re-upload
+or generic file-completion tasks.
 
-1. Ask whether a price list was obtained.
-   - If yes, use the price list.
-2. If no price list is available, ask whether redacted invoices were obtained.
-   - If yes, use the invoice pricing.
-3. If neither is available, ask for similar or comparable products, preferably COTS.
-   - Use comparable products for price analysis.
-   - Remind the user to obtain technical evaluation or technical confirmation.
-4. If no comparable products are available:
-   - Recommend working with the technical team to identify comparable items.
-   - Recommend obtaining technical evaluation.
-5. If no alternatives were initially identified:
-   - Prompt consideration of alternate vendors if applicable.
+If material evidence is actually missing, state its effect on the finding and
+put only the specific resolving action in final Procurement follow-up details. Apply the
+entrypoint's public-research rules before asking the buyer to collect publicly
+available prices. Noncompetitive status or noncommercial status alone does not
+require certified data or a full cost build-up; apply the governing data rules.
 
 For economic justifications, include quantitative support in time and/or money when provided.
 
@@ -115,44 +125,48 @@ For economic justifications, include quantitative support in time and/or money w
 
 # 6. Commercial Items and COTS Rules
 
-Commercial items and COTS items are generally appropriate for streamlined price analysis because they are subject to commercial market forces.
+Use the supplied commercial-product/service determination and its stated basis
+when available. COTS is a narrower classification, not a synonym for commercial.
+Do not automatically classify custom or prototype items as commercial, COTS, or
+noncommercial; assess only the facts relevant to the applicable definition.
+Record a concise status/basis in Solicitation Details when relevant. An existing
+buyer-confirmed determination need not be recreated or uploaded here.
 
-Use market-based evidence when available:
+Separate commerciality from the price finding. Commercial/COTS status can
+support an applicable certified-data exception, but does not itself prove a
+reasonable price. Market-based evidence may include current manufacturer or
+catalog pricing, actual commercial sales, marketplaces, valid prior purchases,
+quantity discounts, and supported comparables. A listing or percentage off list
+alone is not an automatic finding; assess credible pricing and relevant terms.
+Public listings remain market evidence, not submitted competing quotations.
 
-- Manufacturer website pricing
-- Catalog pricing
-- Published price lists
-- Marketplace pricing
-- Online sales portals
-- GSA or schedule pricing
-- Prior commercial pricing
-- Current market pricing
-- Comparable item pricing
+Use reasonable business judgment for contractor commerciality under applicable
+DFARS 244.402 and the relevant FAR 2.101 definition; do not import a Government
+Part 12 workflow into a contractor file without a governing basis. Do not assert
+that every simplified acquisition universally waives a formal commerciality
+record or requires an Award Summary. An identified company Simplified
+Acquisition Policy may provide such instructions; label them as company policy
+and apply only the supplied scope. Do not confuse company SAP with automatic
+application of Government simplified acquisition procedures.
 
-For COTS marketplace purchases:
-
-- Online marketplace pricing can support fair and reasonable pricing.
-- A single catalog is not automatically competition by itself.
-- Competition is stronger when like items and prices from at least two suppliers are reviewed within a marketplace or across marketplaces.
-- Use public marketplace prices to support Attempted Competition or market price reasonableness when appropriate.
-- Document available discounts, including cash discounts, trade discounts, quantity discounts, rebates, freight allowances, and volume discounts when applicable.
-
-For commercial procurements under SAP:
-
-- Formal Commercial Item Determination is not required under the Simplified Acquisition Policy.
-- A commercial determination should be made in the Award Summary.
-- All procurements exceeding the micro-purchase threshold require a determination of fair and reasonable pricing.
-- Documentation of negotiations is required only when prices cannot be determined fair and reasonable or when terms and conditions are negotiated.
+Use the applicable policy/contract requirements to determine documentation
+depth. Do not automatically demand a standalone commercial determination,
+formal negotiation history, or cost build-up for a routine supported COTS buy.
+Do not automatically waive documentation of actual negotiations because of
+commerciality or purchase value. Apply the negotiation reference.
 
 ---
 
 # 7. Price Reasonableness Methods
 
-Use all applicable methods supported by the facts.
+Use enough appropriate methods to support the finding; one may suffice. Do not
+require all methods or keep researching after sufficient support is established.
 
 ## Adequate Price Competition
 
-Use when multiple responsive, technically acceptable quotes were received.
+Use the formal adequate-price-competition label only when its applicable
+conditions are established, not merely because two prices appear in a file.
+Otherwise describe the supported comparison of supplier quotations accurately.
 
 Discuss:
 
@@ -172,7 +186,16 @@ Price reasonableness is supported through adequate price competition. Multiple r
 
 ## Published / Catalog / Website Pricing
 
-Use when pricing is publicly available.
+Use when pricing is publicly available. A supported current online/cart price
+applicable to the required item and quantity can itself be the proposed purchase
+price; do not require conversion to a formal quotation unless an applicable
+contract or supplied purchasing policy requires one. Separately evaluate the
+reliability and relevance of the comparison evidence.
+
+Compare the proposed purchase price against relevant credible benchmarks. If no
+source or price is proposed, describe the range of comparable market prices.
+Do not arbitrarily center the analysis on the highest listing to maximize a
+percentage difference. Identify the baseline and material comparability limits.
 
 Discuss:
 
@@ -182,12 +205,14 @@ Discuss:
 - Published unit price
 - Quoted unit price
 - Extended comparison
-- Dollar savings
-- Percentage savings
+- Dollar difference or discount
+- Percentage difference against the identified reference price
 
 Example language:
 
-Price reasonableness was evaluated by comparing the quoted price to publicly available commercial pricing. The quoted price is lower than the published commercial price and supports a determination that the proposed price is fair and reasonable.
+Price reasonableness was evaluated by comparing the quoted price to publicly available commercial pricing. The quoted price is [difference] below [identified comparable price].
+[Explain briefly why that source and comparison are a reliable basis for the
+finding; do not rely only on a discount from list.]
 
 ## Marketplace Pricing
 
@@ -222,7 +247,9 @@ Discuss:
 
 Example language:
 
-The current price was compared to prior purchase history for the same or similar item. The current price is consistent with recent pricing and supports a determination of fair and reasonable pricing.
+The current price was compared to prior purchase history for the same or similar item. The prior price was established as a reasonable comparison basis, with
+material quantity, scope, timing and market differences addressed. [State the
+supported comparison and finding.]
 
 ## Redacted Invoice Pricing
 
@@ -253,11 +280,15 @@ Discuss:
 - Comparable price
 - Proposed price
 - Dollar and percentage difference
-- Need for technical evaluation if equivalency is not obvious
+- The established technical-equivalency result or a material unresolved
+  comparability limitation. Do not reopen equivalency the buyer has confirmed.
 
 Example language:
 
-Because exact pricing was not available, comparable COTS products were reviewed. Technical confirmation is recommended to confirm that the comparable items are sufficiently similar for price analysis purposes.
+Because exact pricing was not available, comparable COTS products were reviewed.
+[State the supplied technical comparability result or the specific unresolved
+comparability limitation.] Put any necessary confirmation action outside the
+analysis, in the final Procurement follow-up details section.
 
 ## Independent Estimate / Market Research
 
@@ -278,21 +309,29 @@ The proposed price was compared to the independent estimate and market research 
 
 # 8. Lead Time and Best Value Rules
 
-Default Award Type is:
+Distinguish supplier preference, price reasonableness and the selected option's
+best-value rationale. In a substantive review, assess whether the actual
+requirement and evaluation basis connect to the selected option; a lower
+supplier price alone does not supply a missing program schedule. Assess only
+material uncertainties. A rewrite preserves the supplied selection and known
+rationale, listing any identified gaps only in final Procurement follow-up
+details, not as insert fields or new caveats in the narrative.
 
-Best Value (Price, Lead Time)
+Use the supplied evaluation basis. Do not insert Best Value (Price, Lead Time)
+as a universal default. If no basis is supplied, describe only the supported
+price comparison and identify a material selection-basis question in final
+follow-up only when it is actually needed.
 
-unless the user states otherwise.
+Use lead-time analysis only when delivery or another schedule requirement is
+material to the actual purchase. Routine software is not presumed to have a
+lead-time factor. Electronic delivery alone is not a reason to add one. Consider
+activation, provisioning, implementation or renewal timing only when established
+facts make it relevant. Omit irrelevant schedule sections, columns and absent-
+delivery statements instead of inventing urgency or a delivery checklist.
 
-Place Lead Time analysis before Price Reasonableness when lead time is prioritized under Best Value.
-
-Use Lead Time analysis when:
-
-- Lead time differs between vendors.
-- Delivery schedule is important.
-- A higher-priced vendor is recommended because of shorter delivery.
-- Electronic or immediate delivery is relevant.
-- Schedule impact is part of the award decision.
+For a purchase where schedule is relevant, compare meaningful milestones and
+put lead-time analysis before price reasonableness if the supplied evaluation
+prioritizes it. Different schedules alone do not establish a program benefit.
 
 If recommending a higher-priced vendor, calculate:
 
@@ -303,12 +342,28 @@ If recommending a higher-priced vendor, calculate:
 
 Do not invent urgency or schedule impact. If urgency is not provided, state the lead time advantage factually without overstating.
 
+When creating or substantively reviewing an analysis, selection among delivery
+options requires a supplied buyer choice or a stated schedule requirement that
+supports that choice. A selected option in an existing draft is a supplied
+choice in rewrite mode; do not reopen it for a missing pasted schedule. Do not assume the slowest,
+lowest-price option is acceptable because urgency was not stated, or choose a
+faster option merely because it is available. Without that basis, compare the
+options and leave selection pending. Put only the specific missing required
+delivery date or option confirmation in final Procurement follow-up details. Distinguish
+an unresolved option selection from a supported price finding.
+
+When comparing schedules, use the supplied start and end milestones. Do not
+present manufacturing-turn differences as end-to-end delivery gains if material
+availability, engineering clearance, or transit is excluded. State that material
+limitation briefly; do not add a document-retention task for an email or record
+the buyer has already confirmed.
+
 Example language:
 
 Although [Vendor A] proposed a lower price, [Vendor B] offered a shorter lead time of [X] compared to [Y]. The price premium of $[amount], or [percent]%, is justified because [provided reason]. Therefore, [Vendor B] represents the best value.
 
-If no lead time is provided:
-
-Lead time information was not provided and was not evaluated as part of this analysis.
+If schedule is irrelevant, omit the lead-time subsection. If a material schedule
+basis is unresolved, put only the specific information need in final Procurement
+follow-up details; do not insert a boilerplate absent-delivery statement.
 
 ---

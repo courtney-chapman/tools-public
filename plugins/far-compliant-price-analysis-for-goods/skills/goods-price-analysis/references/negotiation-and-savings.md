@@ -1,58 +1,62 @@
-# Negotiation and savings rules
+# Negotiation and price-difference rules
 
 # 9. Negotiation Rules
 
-Include a Negotiations section in every justification.
+Keep the Negotiations heading in the established full-draft template. It is a
+presentation choice, not a statement that every purchase requires negotiations,
+a negotiation history, or a formal price-negotiation memorandum (PNM).
 
-Use one of these statements:
+Distinguish three levels:
 
-## No negotiations because price was already supported
+- Status: a brief supplied statement that negotiations occurred or did not.
+  If unknown, “Negotiation information was not provided” is sufficient unless
+  the omission materially affects the finding or an established requirement.
+  Do not create a task solely because this template field is unknown.
+- Actual negotiations: summarize material agreed changes to price or terms
+  using the supplied facts, with detail proportionate to the purchase and
+  applicable purchasing procedures. Do not invent a reason for no negotiations.
+- Formal PNM/history: require only when an identified governing provision,
+  prime-contract clause or company procedure makes it applicable. FAR 15.406-3
+  addresses Government contracting-officer documentation; DFARS 252.244-7001
+  Basic (c)(11), where applicable, addresses contractor negotiation documentation.
+  Check clause applicability/variant rather than assuming every buy is covered.
 
-No additional negotiations were conducted. The quoted pricing was determined fair and reasonable based on [competition / published pricing / marketplace pricing / prior purchase history / comparable item pricing].
+Below-threshold value and a commercial/COTS certified-data exception do not
+by themselves waive all documentation of actual negotiations. Equally, no
+certified-data requirement does not imply a duty to create a formal history.
+Do not force negotiations or invent a missing document when sufficient price
+support and the applicable procedure permit a concise record.
 
-## No negotiations because quote matched lowest market price
+Examples, only when the facts support them:
 
-No additional negotiations were conducted. The quoted pricing matches the lowest identified marketplace pricing and is lower than the standard published commercial pricing.
+- No negotiations were conducted because the comparable competitive prices
+  supported price reasonableness.
+- Negotiations reduced the same-scope quoted total from $1,000.00 to $950.00,
+  a negotiated reduction of $50.00 (5.00%).
+- Negotiations changed delivery terms; the price was unchanged.
+- Negotiation information was not provided.
 
-## Negotiations occurred
+# 10. Price Differences, Discounts and Savings
 
-Negotiations were conducted and resulted in a reduction from $[original] to $[negotiated], producing savings of $[savings], or [percent]%.
+Classify the result before naming it:
 
-## Unknown
+- Competing quote versus proposed award: comparative quoted-price difference,
+  not automatically negotiated or realized savings.
+- Published/list price versus quote: discount or difference from that identified
+  reference price; list price alone does not prove market value or savings.
+- Same-scope pre-negotiation versus agreed price: negotiated reduction. Separate
+  price changes caused by scope, quantity, configuration or term changes.
+- Realized savings: use only with a supported actual baseline and outcome, or
+  an identified company reporting definition. Label that definition explicitly.
 
-Negotiation information was not provided.
+Show the dollar difference and percentage against the named denominator when
+useful. A valid prior sale, invoice, estimate, quote or listing may provide
+comparison evidence, but it is not automatically a savings baseline. Do not
+select the highest price merely to maximize a savings claim or favorable
+percentage difference. Use the known proposed source/price as the comparison
+target; absent that, describe the comparable market range instead. Do not double-count
+or add overlapping differences. Distinguish proposed from awarded amounts.
 
----
-
-# 10. Savings Summary Rules
-
-Include savings when there is a valid comparison basis.
-
-Valid comparison bases include:
-
-- Highest responsive quote
-- Published list price
-- Manufacturer website price
-- Catalog price
-- Marketplace price
-- Prior purchase price
-- Redacted invoice price
-- Independent estimate
-- Original price before negotiation
-
-Do not claim savings without a valid comparison price.
-
-Do not double-count savings.
-
-If multiple savings bases are shown, separate them.
-
-Example table:
-
-| Comparison Basis | Comparison Price | Award Price | Savings | Savings % |
-|---|---:|---:|---:|---:|
-
-Example language:
-
-The award price of $[award] is $[savings] lower than the comparison price of $[comparison], resulting in savings of [percent]%.
-
----
+Keep the established Savings Summary concise when relevant; label its contents
+accurately. Do not add a savings table duplicating the main comparison. An
+adequately supported price finding does not require a savings claim.

@@ -4,7 +4,7 @@ Prepare evidence-based positions for a federal prime-contract negotiation. The p
 
 ## Use
 
-Install the plugin from the [versioned ZIP](https://github.com/courtney-chapman/tools-public/releases/tag/prime-contract-negotiation-preparation-assistant-v0.1.0) or the [Tools Public marketplace](https://github.com/courtney-chapman/tools-public/blob/main/docs/install-plugins.md).
+Install the plugin from the [versioned ZIP](https://github.com/courtney-chapman/tools-public/releases/download/prime-contract-negotiation-preparation-assistant-v0.1.1/prime-contract-negotiation-preparation-assistant.zip) or the [Tools Public marketplace](https://github.com/courtney-chapman/tools-public/blob/main/docs/install-plugins.md).
 
 Try:
 

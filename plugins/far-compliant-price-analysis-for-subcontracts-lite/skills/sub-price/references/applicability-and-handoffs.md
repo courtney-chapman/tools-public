@@ -60,7 +60,7 @@ among the matters reviewed under FAR 44.202-2(a)(8); identify the separate
 consent package or handoff rather than implying this write-up grants consent.
 Do not add those records as routine sections of this BID SUMMARY.
 
-Beyond the three service-pricing inputs above, ask for missing facts only when
+Ask for missing facts, including service-pricing inputs, only when
 they prevent a useful analysis. If enough facts exist to draft part of the
 document, write that part and identify the specific gap. Do not request
 administrative fields, labor hours, or historical files by default. Request a

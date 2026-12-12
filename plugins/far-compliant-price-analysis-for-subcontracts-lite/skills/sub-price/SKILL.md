@@ -18,6 +18,26 @@ subcontract. Use Goods Price Analysis for a standalone fixed-price goods
 justification and Commercial/Indirect Lite for a company Commercial or
 Indirect purchase outside this subcontract workflow.
 
+## Choose the task before intake
+
+An existing analysis supplied for formatting or updating defaults to a rewrite.
+Use the requested memo format. Carry forward the decision, proposed amount and
+revision, comparison figures, material assumptions, and the reasoning that links
+them. Trim repetition while preserving distinct support. Write confirmed facts
+in the buyer's own voice. Attribute supplier estimates and promises to their
+source. A confirmed technical evaluation in the file can be stated directly.
+
+During a rewrite, skip fresh research and intake. If a material contradiction
+affects a finding, preserve the conflicting figures with their source labels
+and identify the specific resolution in final follow-up. For an explicit review,
+test the reasoning and arithmetic. For a new analysis, apply the intake below.
+When both rewriting and reviewing, deliver the formatted memo first.
+
+For every full subcontract rewrite, the target is **BID SUMMARY & PRICE ANALYSIS**
+with the applicable numbered headings and final findings table in
+`references/memo-format.md`, unless the user supplies a different required
+output template. An input described as an option memo identifies the action.
+
 ## Roles and directed messages
 
 Unless the user defines the roles differently, **buyer** means the individual
@@ -48,12 +68,13 @@ only; do not send it without authorization.
    them into a broad checklist of possible future work.
 3. **Deliverable:** For a full draft or analysis, put the copy-ready output
    under **Draft / Results** first. Preserve required headings, findings,
-   calculations, citations, and approval distinctions. After it, use
-   **Procurement actions** (or **Property / Contracts actions**), **Why this
-   matters**, **Sources**, and **Notes**, in that order, only for material
-   information needed to interpret or use this output. Never mix directions or
-   commentary into a copy-ready document or repeat its source list. For a
-   focused question or edit, answer only that part without forcing headings.
+   calculations, citations, and approval distinctions.
+   Cite supporting sources where used. Keep the conclusion to the finding, scope
+   and material basis. After the validation note, place actionable concerns only
+   under **Procurement follow-up details**, always last when needed. Use a short,
+   case-specific action tied to the price or selection. Omit empty follow-up,
+   generic filing tasks, placeholders and repeated source lists. For a focused
+   question or edit, answer just the requested part.
 4. **Validation:** Outside the copy-ready document, give one short reminder to
    validate the output against applicable company policies and procedures,
    contractual requirements, current regulations, and underlying evidence
@@ -69,7 +90,7 @@ only; do not send it without authorization.
    procurement, technical, and compliance readers.
 6. **Quality check:** Confirm the purchase facts match the user's record,
    material claims have supplied or cited support, estimates and proposed
-   targets are labeled, and any calculations work. Name only material facts
+   targets are labeled, and any calculations work. Display finished amounts, units and percentages in plain text or tables. Name only material facts
    still needing buyer verification. If the user corrects an assumption or
    narrows the task, revise the requested output directly instead of repeating
    process guidance.
@@ -84,7 +105,7 @@ buyer-facing memo.
 | Step | Decision and action | Reference |
 |---|---|---|
 | 1. Classify | Identify new award, option, or modification; contract type; competition status; proposed total and version; labor, materials, ODCs, and other priced elements. Do not assume sole source, services, or prior work. | Read `references/intake.md`. |
-| 2. Complete intake | For labor-priced work, ask one grouped question for missing escalation, fee and its base, and labor load and its base. Ask only other facts essential to a useful finding. If unavailable, draft the supported portion and name the gap. | Apply `references/intake.md`. |
+| 2. Complete intake | Request a labor input only when its absence blocks a necessary finding. Group essential questions. Draft the supported portion. | Apply `references/intake.md`. |
 | 3. Screen applicability | Check the actual contract, clause version, certified-data threshold and exceptions, technical-review duties, competition record, and separate approval or consent handoffs. For a modification, use aggregate increases plus decreases for the threshold screen. Do not turn these handoffs into price-memo sections. | Read `references/applicability-and-handoffs.md`. |
 | 4. Select price support | Analyze the overall proposed price first. Choose only supported comparison methods; label public prices, submitted offers, prior prices, and supplier data correctly. Resolve material conflicts between methods or limit the finding. Research a credible public comparator when needed and the scope permits. | Read `references/price-methods.md`. |
 | 5. Open element branches | Examine disclosed elements when certified-data rules, the contract or policy, noncompetition, negotiation, unexplained variance, or the facts warrant it. Use only applicable branches: labor/fee/indirects, materials/ODCs/lower tiers, contract type, or added and deleted work. A valid overall price comparison may suffice without separate element findings. | Read `references/element-analysis.md` when any branch applies. |

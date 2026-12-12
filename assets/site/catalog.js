@@ -328,10 +328,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-true-cost-of-a-supplier"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/indirect-and-commercial-price-analysis-for-services-lite-v0.2.5/indirect-and-commercial-price-analysis-for-services-lite.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/indirect-and-commercial-price-analysis-for-services-lite-v0.2.6/indirect-and-commercial-price-analysis-for-services-lite.zip",
     "starter_prompt": "For a fictional internal training purchase, compare an $8,400 proposal for six virtual sessions with a $9,100 proposal for four onsite sessions plus materials. Our team prefers onsite delivery. Draft a short price-reasonableness note that addresses the scope difference and identifies what needs clarification before award. This is a company indirect purchase, not a government subcontract.",
     "expected_result": "A concise price comparison that addresses scope differences and evidence gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/indirect-and-commercial-price-analysis-for-services-lite-v0.2.5"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/indirect-and-commercial-price-analysis-for-services-lite-v0.2.6"
   },
   {
     "id": "far-compliant-price-analysis-for-subcontracts-lite",
@@ -345,10 +345,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-true-cost-of-a-supplier"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-subcontracts-lite-v0.2.7/far-compliant-price-analysis-for-subcontracts-lite.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-subcontracts-lite-v0.2.8/far-compliant-price-analysis-for-subcontracts-lite.zip",
     "starter_prompt": "Draft a BID SUMMARY & PRICE ANALYSIS for a fictional fixed-price inspection subcontract. Two bidders quoted $142,000 and $151,000 for a six-month scope. The lower quote excludes travel, estimated separately at $14,000; the higher quote includes travel. The team proposes the $151,000 offer. Compare the known prices, flag the travel uncertainty, and include an element findings table.",
     "expected_result": "A bid summary and element findings table with a supported price conclusion or stated gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-subcontracts-lite-v0.2.7"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-subcontracts-lite-v0.2.8"
   },
   {
     "id": "software-saas-negotiation-strategy",

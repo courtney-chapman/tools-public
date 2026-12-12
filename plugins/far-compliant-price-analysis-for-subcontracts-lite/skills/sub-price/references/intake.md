@@ -12,9 +12,10 @@ and deliverables. Use a buyer-developed estimate when one exists; record its
 date, assumptions, and whether it preceded receipt or review of supplier
 pricing. Never create a retrospective estimate and call it independent.
 
-For a service or other labor-priced subcontract, **before drafting the final
-analysis**, ask one grouped question for any of these three pricing inputs not
-already supplied:
+For new analysis or explicit review, use a comparable fully burdened rate when
+it supports the required finding. Ask about a build-up only when the scope,
+an unexplained variance, or an applicable requirement calls for a separate
+finding. Request only the material missing input from this list:
 
 1. Proposed escalation by year or period, or confirmation that no escalation
    is proposed or that it is not applicable. If period rates are supplied,

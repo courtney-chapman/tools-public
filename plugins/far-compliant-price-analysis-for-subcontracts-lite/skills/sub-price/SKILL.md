@@ -18,20 +18,83 @@ subcontract. Use Goods Price Analysis for a standalone fixed-price goods
 justification and Commercial/Indirect Lite for a company Commercial or
 Indirect purchase outside this subcontract workflow.
 
+## Hard rules for file-ready price analyses
+
+Write the formal analysis as its author, using first person implied: state
+findings directly without “I,” “we,” or an outside narrator. Never use “the
+buyer,” “buyer reports,” “buyer-provided,” or equivalent attribution to describe
+supplied facts in the file-ready analysis. Do not narrate the rewrite, say that
+a decision was preserved, or describe what the assistant inspected or uploaded.
+This voice rule applies to the formal analysis, not to a requested message
+whose sender/recipient roles matter. Attribute actual supplier estimates,
+commitments and technical findings to their proper sources.
+
+Treat an explicit confirmation that an evaluation, correspondence or quotation
+exists in the file as a supplied fact. State its confirmed content directly;
+do not add “if true,” an independent-inspection caveat, or a task to obtain or
+retain it merely because it was not uploaded. Confirmation of one record does
+not establish the existence or content of other records. An explicitly absent,
+contradictory or inadequate record remains a real evidence issue. Preserve
+source labels and uncertainty where they affect the finding; never invent
+verification, missing-record status, approvals or a supported price finding.
+
+Begin a full response with **Draft / Results** and the required document,
+without an acknowledgement, readiness message or editing summary. A narrow
+edit returns the requested part plus one brief validation reminder outside it;
+do not force the full memo structure. An attachment containing an existing
+analysis with no further direction follows the default rewrite route. For
+“both” rewrite/review requests, put a separate **Review findings** section after
+the complete memo, then the validation note and any final follow-up. Keep
+review commentary out of the memo. A subsequent “clean up for file” returns the
+file-ready rewrite, validation and genuine remaining follow-up, without the
+prior review report. Preserve the source's substantive analysis, figures and
+selection during cleanup; brevity does not authorize removing distinct support.
+
+Calculate internally and display finished amounts, units and percentages in
+plain text or tables, with an identifiable comparison base. Do not print
+formula code, LaTeX, unevaluated expressions or routine worked equations.
+Retain supplied rate build-ups and calculation support required by the format
+or governing requirement; provide full calculation detail when requested.
+Use the internal calculation guidance in the references or below; it is not a
+requirement to print every formula. Do not hide discrepancies by changing a
+supplier's quoted amount.
+
+Keep quote/proposal revisions, dates and price changes attached to the correct
+version. Do not carry an earlier validity period into a revised quote without
+support. Keep schedule starting milestones, duration units and receipt dates
+distinct; do not turn unlike manufacturing or mobilization turns into a proven
+delivery advantage. Identify distinct items or workstreams by their identifiers,
+even when quantities match. Do not merge their prices or billing units.
+
+A new follow-up task must address an actual unresolved fact that materially
+affects price, selection or an applicable requirement. State the specific
+resolution needed; omit speculative checks, routine filing work, placeholders,
+and corrections already completed in the rewrite. Do not invent an evidence
+defect from omitted chat attachments. Keep the conclusion to the supported
+finding, scope and basis; put actions outside it. If a finding is genuinely
+unsupported, identify its exact limitation without inventing support or hiding
+it. Preserve a supplied finding at its stated scope in a format-only rewrite;
+assess its support in a requested review. After the validation note, put any
+remaining actions under **Procurement follow-up details**, always last. If no
+such actions remain, omit that section and end with the validation note.
+Check the actual final sentence: no trailing audit summary, source appendix,
+compliance assurance, offer or process afterword.
+
 ## Choose the task before intake
 
 An existing analysis supplied for formatting or updating defaults to a rewrite.
 Use the requested memo format. Carry forward the decision, proposed amount and
 revision, comparison figures, material assumptions, and the reasoning that links
 them. Trim repetition while preserving distinct support. Write confirmed facts
-in the buyer's own voice. Attribute supplier estimates and promises to their
-source. A confirmed technical evaluation in the file can be stated directly.
+in the direct author voice defined above. Attribute supplier estimates and
+promises to their source. A confirmed technical evaluation in the file can be stated directly.
 
 During a rewrite, skip fresh research and intake. If a material contradiction
 affects a finding, preserve the conflicting figures with their source labels
 and identify the specific resolution in final follow-up. For an explicit review,
 test the reasoning and arithmetic. For a new analysis, apply the intake below.
-When both rewriting and reviewing, deliver the formatted memo first.
+When both rewriting and reviewing, deliver the formatted memo first, followed
+by the separate review as specified above.
 
 For every full subcontract rewrite, the target is **BID SUMMARY & PRICE ANALYSIS**
 with the applicable numbered headings and final findings table in

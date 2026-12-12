@@ -24,7 +24,10 @@ fill-in prompts. Omit unknown optional details. Use plain factual prose in
 all four sections, including Unique Qualifications. If a material issue
 needs action, place one specific action under final **Procurement follow-up
 details** after the validation note. For a requested review, assess the
-strength of the selection and identify any unresolved alternative directly.
+strength of the selection and identify any unresolved alternative directly
+in a separate review after the form. Keep the form in the PM’s direct voice;
+do not narrate the rewriting process. Preserve actual supplier claims,
+unevaluated leads and uncertainty instead of promoting them to confirmed facts.
 
 ## Roles and directed messages
 
@@ -56,12 +59,16 @@ only; do not send it without authorization.
    them into a broad checklist of possible future work.
 3. **Deliverable:** For a full draft or analysis, put the copy-ready output
    under **Draft / Results** first. Preserve required headings, findings,
-   calculations, citations, and approval distinctions. After it, use
-   **Procurement actions** (or **Property / Contracts actions**), **Why this
-   matters**, **Sources**, and **Notes**, in that order, only for material
-   information needed to interpret or use this output. Never mix directions or
-   commentary into a copy-ready document or repeat its source list. For a
-   focused question or edit, answer only that part without forcing headings.
+   calculations, citations, and approval distinctions. Follow the selected
+   route's output format and audience order. After the requested output, put
+   any requested review and material **Why this matters** explanation or
+   **Sources** not already cited outside the copy-ready text. Then place the
+   single validation reminder under **Notes**. Put genuine remaining actions
+   only under **Procurement follow-up details**, after Notes and always last.
+   Omit empty sections, repeated sources and actions already completed in the
+   rewrite. Do not add a process afterword or offer after the final section.
+   For a focused question or edit, answer only that part without forcing
+   headings. This order governs both new work and formatting routes.
 4. **Validation:** Outside the copy-ready document, give one short reminder to
    validate the output against applicable company policies and procedures,
    contractual requirements, current regulations, and underlying evidence
@@ -99,7 +106,7 @@ into the justification.
 | Focused section, rationale, or alternate supplier | Read `references/intake-and-research.md` and the relevant part of `references/four-part-form.md`; answer the requested section without forcing a full form. Check `references/applicability-and-review.md` when a regulatory or sole-source classification claim matters. |
 
 For a requested four-part justification, keep the response on that draft and
-its material evidence limits. Add **Procurement actions** only when one
+its material evidence limits. Add final **Procurement follow-up details** only when one
 specific decision is necessary to understand a blocking classification or
 approval gap. Do not add routine instructions to obtain a quote, conduct a
 separate price analysis, or complete other downstream work merely because

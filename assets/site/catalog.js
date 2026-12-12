@@ -276,10 +276,10 @@ window.catalogItems = [
     "related_ids": [
       "commercial-item-determination"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-commercial-item-determination-v0.1.7/far-compliant-commercial-item-determination.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-commercial-item-determination-v0.1.8/far-compliant-commercial-item-determination.zip",
     "starter_prompt": "Assess this fictional offer under FAR 2.101: ExampleCloud sells a standard hosted scheduling subscription to private businesses at published per-seat rates. Our buyer also wants a custom reporting dashboard. Evaluate commercial product, commercial service, and COTS status separately, and identify evidence needed before a determination.",
     "expected_result": "A commerciality analysis organized around the relevant definition and evidence gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-commercial-item-determination-v0.1.7"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-commercial-item-determination-v0.1.8"
   },
   {
     "id": "far-compliant-non-competitive-source-justification",
@@ -294,10 +294,10 @@ window.catalogItems = [
       "behind-the-buy-competition-question",
       "noncompetitive-source-justification"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-non-competitive-source-justification-v0.1.7/far-compliant-non-competitive-source-justification.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-non-competitive-source-justification-v0.1.8/far-compliant-non-competitive-source-justification.zip",
     "starter_prompt": "Review a fictional prime contractor’s proposed $48,000 purchase of a replacement control module from the original manufacturer. The requester says it is the only module that fits an installed test stand, but has no market search or compatibility evidence. Draft the four-part noncompetitive justification with clear placeholders for unsupported claims; do not present it as approved.",
     "expected_result": "A four-part justification draft or evidence checklist that distinguishes research from assumptions.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-non-competitive-source-justification-v0.1.7"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-non-competitive-source-justification-v0.1.8"
   },
   {
     "id": "far-compliant-price-analysis-for-goods",
@@ -328,10 +328,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-true-cost-of-a-supplier"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/indirect-and-commercial-price-analysis-for-services-lite-v0.2.6/indirect-and-commercial-price-analysis-for-services-lite.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/indirect-and-commercial-price-analysis-for-services-lite-v0.2.7/indirect-and-commercial-price-analysis-for-services-lite.zip",
     "starter_prompt": "For a fictional internal training purchase, compare an $8,400 proposal for six virtual sessions with a $9,100 proposal for four onsite sessions plus materials. Our team prefers onsite delivery. Draft a short price-reasonableness note that addresses the scope difference and identifies what needs clarification before award. This is a company indirect purchase, not a government subcontract.",
     "expected_result": "A concise price comparison that addresses scope differences and evidence gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/indirect-and-commercial-price-analysis-for-services-lite-v0.2.6"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/indirect-and-commercial-price-analysis-for-services-lite-v0.2.7"
   },
   {
     "id": "far-compliant-price-analysis-for-subcontracts-lite",
@@ -345,10 +345,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-true-cost-of-a-supplier"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-subcontracts-lite-v0.2.8/far-compliant-price-analysis-for-subcontracts-lite.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-subcontracts-lite-v0.2.9/far-compliant-price-analysis-for-subcontracts-lite.zip",
     "starter_prompt": "Draft a BID SUMMARY & PRICE ANALYSIS for a fictional fixed-price inspection subcontract. Two bidders quoted $142,000 and $151,000 for a six-month scope. The lower quote excludes travel, estimated separately at $14,000; the higher quote includes travel. The team proposes the $151,000 offer. Compare the known prices, flag the travel uncertainty, and include an element findings table.",
     "expected_result": "A bid summary and element findings table with a supported price conclusion or stated gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-subcontracts-lite-v0.2.8"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-subcontracts-lite-v0.2.9"
   },
   {
     "id": "software-saas-negotiation-strategy",

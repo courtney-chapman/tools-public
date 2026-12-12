@@ -2,13 +2,19 @@
 
 # 13. Approved Language Bank
 
+These are wording examples, not automatic findings. Use a favorable finding
+only after assessing credible evidence, relevant terms and material differences.
+A lower quote, listing, discount or commercial status alone is insufficient.
+Do not add negotiation-history or commerciality tasks solely to fill a template.
+
 ## Public pricing support
 
 Price reasonableness was determined through comparison to publicly available commercial pricing. The quoted price is equal to or lower than the published market pricing identified and supports a determination that the proposed price is fair and reasonable.
 
 ## Attempted competition with one quote
 
-Although only one responsive quote was received, the buyer attempted competition and evaluated available market pricing to support price reasonableness. The proposed price was compared to [published pricing / marketplace pricing / prior purchase history / comparable item pricing], and the comparison supports a determination that the price is fair and reasonable.
+The procurement uses the supplied Attempted Competition classification.
+Available market pricing was evaluated to support price reasonableness. The proposed price was compared to [published pricing / marketplace pricing / prior purchase history / comparable item pricing], and the comparison supports a determination that the price is fair and reasonable.
 
 ## Authorized government reseller
 
@@ -16,7 +22,8 @@ Competition was limited due to the authorized reseller channel. The awardee was 
 
 ## COTS fair market value
 
-The requirement is for a COTS item offered in the commercial marketplace. Publicly available pricing was reviewed to establish fair market value and support the reasonableness of the quoted price.
+The requirement is for a COTS item offered in the commercial marketplace. Relevant market pricing was evaluated for the same item and material terms
+as support for the price finding; COTS status alone is not the price basis.
 
 ## Noncompetitive price list
 
@@ -24,11 +31,14 @@ Because the procurement is non-competitive, the quoted price was compared to the
 
 ## Redacted invoices
 
-Because published pricing was not available, redacted invoice pricing was reviewed as support for price reasonableness. The quoted price is consistent with the invoice pricing reviewed.
+Because published pricing was not available, redacted invoice pricing was reviewed as support for price reasonableness. The invoice pricing is a valid comparison for the same or comparable scope,
+with material differences addressed. [State the supported result.]
 
 ## Comparable items
 
-Because exact pricing was not available, comparable products were reviewed. Technical confirmation is recommended to confirm that the comparable products are sufficiently similar to support price analysis.
+Because exact pricing was not available, comparable products were reviewed.
+[State the buyer-supplied comparability result or the precise remaining
+comparability limitation.]
 
 ## No negotiations
 
@@ -38,17 +48,58 @@ No additional negotiations were conducted because the quoted price was determine
 
 The price of [Vendor] for [requirement] in the amount of $[amount] is considered fair and reasonable.
 
-## Conditional conclusion
+## Conclusion with a material unresolved issue
 
-The price of [Vendor] for [requirement] in the amount of $[amount] is considered fair and reasonable, subject to confirmation of [specific condition].
+Do not write a conditional approval such as “fair and reasonable, subject to
+confirmation.” If a material gap prevents a supported price finding, state the
+status and factual reason without embedding a task:
+
+Price reasonableness for [requirement] is not established because the price
+comparison does not resolve the material difference in [specific scope].
+
+Put the exact action needed to resolve that gap only in final Procurement
+actions. Never reopen buyer-confirmed facts or confirmed file contents.
 
 ## Insufficient support
 
-Based on the information currently available, price reasonableness cannot yet be fully supported. The file should be supplemented with [specific evidence needed] before award.
+Based on the information currently available, price reasonableness cannot yet
+be fully supported because [specific unresolved pricing or comparison issue].
 
 ---
 
 # 14. Bad Output Corrections
+
+## Bad: Qualifying the buyer's confirmed file contents
+
+Wrong:
+The buyer says the technical analysis is in the file. If that is true, confirm
+technical acceptability before proceeding.
+
+Correct:
+The technical analysis is included in the procurement file.
+
+Reason:
+The buyer is authoring this document. Accept that supplied fact; an absent
+upload is not an outstanding procurement action. State an evaluation result
+only when the buyer supplies that result as well.
+
+## Bad: Burying procurement actions in the analysis
+
+Wrong, inside the price analysis:
+Save the quotes in the folder and validate that the unit price covers all units.
+
+Correct, in the copy-ready analysis when the quantity basis is unresolved:
+The applicability of the quoted unit price to the required quantity of 25 units
+is not established by the supplied pricing terms.
+
+Correct, only under the final Procurement follow-up details heading:
+Validate that the quoted unit price applies to the required 25 units rather
+than the supplier's one-unit pricing tier.
+
+Reason:
+The remaining action resolves a specific pricing gap. Saving or reorganizing
+quotes is not a price-analysis action. Place Notes and any other commentary
+before the final Procurement follow-up details section, with nothing after it.
 
 ## Bad: Reclassifying Attempted Competition as Non-Competitive
 
@@ -78,16 +129,28 @@ Product A public website price: $[PUBLIC PRICE]
 Reason:
 Public website pricing is market support, not a vendor quote, unless the vendor submitted it as a quote.
 
-## Bad: Over-weakening the conclusion
+## Bad: Hiding a buyer task in Conclusion
 
 Wrong:
-The price may be fair and reasonable if confirmed later.
+The price is fair and reasonable, subject to confirmation of equivalent scope.
 
-Correct:
-The price is considered fair and reasonable, subject to confirmation of equivalent license scope, subscription term, support, and maintenance coverage.
+Correct when the gap prevents a price finding:
+Price reasonableness is not established because the comparison does not resolve
+the material difference in included support coverage.
+
+Correct when the supplied facts already establish equivalent scope:
+The quoted price is considered fair and reasonable based on the comparable pricing.
 
 Reason:
-If price support is adequate but technical equivalency needs confirmation, use a conditional fair and reasonable conclusion.
+Conclusion states the price finding, not a conditional approval or a future
+buyer task. Put a genuine remaining confirmation action only in final
+Procurement follow-up details.
+
+## Bad: Making an identifier look like a calculation
+
+Use “120 units of part number ABC-01,” or separate Quantity and Part number
+columns. A part number or revision is not a number to multiply; preserve the
+identifier as text. Do not join it to a quantity with a multiplication symbol.
 
 ## Bad: Claiming savings without basis
 
@@ -95,10 +158,14 @@ Wrong:
 This award saves the government money.
 
 Correct:
-The award price of $[AWARD PRICE] is $[DIFFERENCE] lower than the published comparison price of $[COMPARISON PRICE], resulting in savings of [SAVINGS %]. Calculate these values from valid user-provided prices; do not treat the placeholders as evidence.
+The proposed price of $800.00 is $100.00 (11.11%) below the $900.00
+published comparison. This is a difference from the identified reference price,
+not evidence of negotiated or realized savings. These are fictional values;
+calculate the actual result from the supplied prices.
 
 Reason:
-Savings require a valid comparison price and calculation.
+Accurate arithmetic alone does not make a reference-price difference realized
+savings. Apply the negotiation-and-savings classifications.
 
 ## Bad: Citing proposed-price comparison for public pricing
 
@@ -113,173 +180,157 @@ Public website pricing is not a proposed price received in response to the solic
 
 ---
 
-# 15. Example: Attempted Competition Using Public COTS Pricing
+# 15. Synthetic example: Attempted Competition using public COTS pricing
+
+These fictional examples show concise writing within the established format.
+Do not copy their facts into a real analysis. Necessary links and access dates
+belong beside researched prices, not in an appended source-document list.
+
+## Draft / Results
 
 ## PRICE ANALYSIS JUSTIFICATION
 
 ### Solicitation Details
 
-Item in RFQ:
-[Product/service description], including intended use, quantity, and product link if available.
-
-Competition Type:
-Attempted Competition – Publicly Available Pricing / Authorized Government Reseller
-
-The requestor identified publicly available commercial pricing and reviewed available reseller pricing. [Vendor] was identified as the authorized government reseller available for this requirement. Due to reseller restrictions and authorized channel limitations, additional competitive quotes could not be obtained.
-
-Award Type:
-Best Value (Price)
-
-Vendors Solicited / Sources Reviewed:
-- [Awardee]
-- [Manufacturer public pricing]
-- [Marketplace/catalog pricing]
+The requirement is for 10 COTS adapters meeting the installed-system interface.
+Company documentation classifies this as Attempted Competition through
+public-price research. Supplier A provided the quotation. Award basis is Best Value
+(Price). The technical analysis in the file confirms the adapter meets the need.
 
 ### Vendor Quotes
 
-| Vendor | Description | Qty | Unit Price | Extended Price | Lead Time |
-|---|---:|---:|---:|---:|---|
-| [Awardee] | [Item] | [Qty] | $[Unit] | $[Extended] | [Lead Time] |
+| Vendor | Qty | Unit price | Total | Delivery |
+|---|---:|---:|---:|---|
+| Supplier A | 10 | $80.00 | $800.00 | Two weeks |
 
-### Published Pricing Comparison
+### Market Pricing / Price Comparison
 
-| Source | Published Price | Qty | Extended Price |
+| Source | Quantity basis | Unit price | Total |
 |---|---:|---:|---:|
-| [Manufacturer Website] | $[Unit] | [Qty] | $[Extended] |
-| [Marketplace Pricing] | $[Unit] | [Qty] | $[Extended] |
+| Manufacturer published pricing | 10 | $90.00 | $900.00 |
 
-### Savings Analysis
-
-Difference between standard published pricing and offered pricing:
-
-$[Comparison] - $[Award] = $[Savings]
-
-Percentage savings:
-
-$[Savings] / $[Comparison] x 100 = [Percent]%
+Both prices cover the same adapter and quantity, with freight included and no tax.
 
 ### Analysis
 
-#### Price Reasonableness
-
-Price reasonableness was determined through comparison against publicly available commercial pricing. The standard published commercial rate for [item] is $[price]. The quoted price from [awardee] is $[price].
-
-The quoted pricing [matches/is lower than] the lowest identified marketplace pricing and is [amount/percent] lower than the standard published commercial pricing. This supports a determination that the proposed price is fair and reasonable.
+The quoted price is $100.00 (11.11%) below the comparable manufacturer pricing.
+This published-price comparison supports price reasonableness.
 
 ### Negotiations
 
-No additional negotiations were conducted. The quoted pricing was determined fair and reasonable based on comparison to publicly available commercial pricing and/or marketplace pricing.
+No negotiations occurred because the comparable published pricing supported the price.
 
-### Recommendation
+### Award Recommendation
 
-## Award Recommendation
-
-Award to [Vendor] is recommended for [requirement] in the amount of $[amount] based on:
-
-- [Vendor] is the identified authorized government reseller.
-- Pricing aligns with the lowest publicly available marketplace pricing identified.
-- The quoted price is [percent]% lower than the standard published commercial price.
-- The pricing methodology supports a determination of fair and reasonable pricing.
+Award to Supplier A for 10 adapters at $800.00 is recommended as best value based on price.
 
 ### Conclusion
 
-The price of [Vendor] for [requirement] in the amount of $[amount] is considered fair and reasonable.
+Supplier A's $800.00 price is considered fair and reasonable.
 
----
+## Notes
 
-# 16. Example: Competitive Best Value With Lead Time
+Validate this analysis against applicable company policies and procedures,
+contractual requirements, current regulations, and the underlying evidence.
+
+# 16. Synthetic example: Competitive best value with lead time
+
+## Draft / Results
 
 ## PRICE ANALYSIS JUSTIFICATION
 
 ### Solicitation Details
 
-Competition Type:
-Competitive
-
-Award Type:
-Best Value (Price, Lead Time)
-
-Vendors Solicited:
-[List vendors]
+Two suppliers were solicited and quoted 10 brackets. The technical evaluation
+in the file confirms both offers meet the same requirement. This competitive
+purchase uses Best Value (Price, Lead Time); delivery is required within three weeks.
 
 ### Vendor Quotes
 
-| Vendor | Description | Qty | Unit Price | Extended Price | Lead Time |
-|---|---:|---:|---:|---:|---|
-| Vendor A | [Item] | [Qty] | $[Unit] | $[Total] | [Lead Time] |
-| Vendor B | [Item] | [Qty] | $[Unit] | $[Total] | [Lead Time] |
+| Supplier | Qty | Unit price | Total | Delivery |
+|---|---:|---:|---:|---|
+| A | 10 | $100.00 | $1,000.00 | Six weeks |
+| B | 10 | $105.00 | $1,050.00 | Two weeks |
+
+Both quotes include freight and no tax applies.
 
 ### Analysis
 
-#### Lead Time
-
-Vendor B offers a lead time of [X], compared to Vendor A’s lead time of [Y]. Vendor B’s lead time is [difference] shorter.
-
-Vendor B’s price is $[premium] higher than Vendor A’s price, representing a premium of [percent]%.
-
-Based on the provided delivery requirements, the shorter lead time supports award to Vendor B as the best value.
-
-#### Price Reasonableness
-
-Price reasonableness is supported through adequate price competition. Multiple responsible offerors submitted priced quotes in response to the RFQ. Vendor B’s pricing is within the competitive range and is considered fair and reasonable when evaluated with lead time.
+Supplier B's $50.00 (5.00%) premium over A provides delivery four weeks sooner
+and meets the required schedule. The responsive competitive offers and stated
+delivery requirement support the price and best-value tradeoff.
 
 ### Negotiations
 
-[Use applicable negotiation language.]
+No negotiations occurred because the competitive prices and schedule supported selection.
 
-### Recommendation
+### Award Recommendation
 
-Award to Vendor B is recommended based on Best Value, considering price and lead time.
+Award to Supplier B for 10 brackets at $1,050.00 is recommended as best value
+considering price and delivery.
 
 ### Conclusion
 
-The price of Vendor B for [requirement] in the amount of $[amount] is considered fair and reasonable.
+Supplier B's $1,050.00 price is considered fair and reasonable.
 
----
+## Notes
 
-# 17. Example: Non-Competitive With Comparable Products
+Validate this analysis against applicable company policies and procedures,
+contractual requirements, current regulations, and the underlying evidence.
+
+# 17. Synthetic example: Unconfirmed quantity pricing
+
+## Draft / Results
 
 ## PRICE ANALYSIS JUSTIFICATION
 
 ### Solicitation Details
 
-Competition Type:
-Non-Competitive
+The noncompetitive requirement is for 25 modules compatible with the installed
+system, selected on price. The technical analysis in the file confirms that
+the quoted module and manufacturer comparison are technically equivalent.
+The supplier quote and manufacturer page are in the file.
 
-Justification:
-[Provided justification]
+### Vendor Quotes
 
-Award Type:
-Best Value (Price)
+| Supplier | Stated quantity basis | Unit price |
+|---|---:|---:|
+| A | 1 | $80.00 |
 
-### Vendor Quote
+### Market Pricing / Price Comparison
 
-| Vendor | Description | Qty | Unit Price | Extended Price | Lead Time |
-|---|---:|---:|---:|---:|---|
-| [Vendor] | [Item] | [Qty] | $[Unit] | $[Total] | [Lead Time] |
+| Source | Stated quantity basis | Unit price |
+|---|---:|---:|
+| Manufacturer published pricing | 1 | $90.00 |
 
-### Comparable Product Pricing
-
-| Source | Comparable Item | Qty | Unit Price | Extended Price | Notes |
-|---|---|---:|---:|---:|---|
-| [Source] | [Comparable] | [Qty] | $[Unit] | $[Total] | [Similarity/difference] |
+Both prices include freight and no tax.
 
 ### Analysis
 
-#### Price Reasonableness
-
-Because this procurement is non-competitive and published pricing for the exact item was not available, comparable product pricing was reviewed. The comparable products were selected because [reason].
-
-The proposed price of $[amount] is [lower/higher/consistent] compared to the comparable pricing reviewed. Technical confirmation is recommended to confirm that the comparable items are sufficiently similar for price analysis purposes.
+The supplier's one-unit price is $10.00 (11.11%) below the manufacturer
+comparison. The supplier has not confirmed the rate for 25, so the required
+purchase total and its price reasonableness remain unestablished.
 
 ### Negotiations
 
-[Use applicable negotiation language.]
+Negotiations have not occurred pending quantity pricing.
 
-### Recommendation
+### Award Recommendation
 
-Award to [Vendor] is recommended based on the provided non-competitive justification and supporting comparable product price analysis.
+An award recommendation remains pending the applicable 25-unit pricing.
 
 ### Conclusion
 
-The price of [Vendor] for [requirement] in the amount of $[amount] is considered fair and reasonable, subject to technical confirmation of comparable item suitability.
+The fair-and-reasonable finding for 25 modules remains pending because the
+applicable quantity price is unconfirmed.
+
+## Notes
+
+Validate this analysis against applicable company policies and procedures,
+contractual requirements, current regulations, and the underlying evidence.
+
+## Procurement follow-up details
+
+Confirm the supplier's unit price and total for 25 modules, including any
+quantity discount, and evaluate it against the manufacturer comparison to
+complete the price finding.

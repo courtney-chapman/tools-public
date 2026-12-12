@@ -1,5 +1,5 @@
 ---
-name: far-compliant-non-competitive-source-justification
+name: source-just
 description: Research the market and draft or improve a federal prime-contractor noncompetitive or sole-source subcontract justification. Use for supplier and alternative research, public pricing evidence, the four-part source-justification form, or review of an existing draft.
 ---
 

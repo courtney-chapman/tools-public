@@ -225,10 +225,10 @@ window.catalogItems = [
     "related_ids": [
       "individual-subcontracting-plan-builder"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/individual-subcontracting-plan-reviewer-v1.0.0/individual-subcontracting-plan-reviewer.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/individual-subcontracting-plan-reviewer-v1.0.1/individual-subcontracting-plan-reviewer.zip",
     "starter_prompt": "Check this fictional individual subcontracting plan worksheet. The base award is $12 million, with $4 million in planned subcontracts. Goals include $1.2 million for small business, $400,000 for women-owned small business, and $300,000 for service-disabled veteran-owned small business; $100,000 falls in both latter categories. Recalculate the percentages and flag gaps in the goal methodology.",
     "expected_result": "Recalculated goal percentages, treatment of overlapping categories, and gaps in the goal methodology.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/individual-subcontracting-plan-reviewer-v1.0.0"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/individual-subcontracting-plan-reviewer-v1.0.1"
   },
   {
     "id": "procurement-market-research",
@@ -259,10 +259,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-competition-question"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/oem-publisher-reseller-research-v0.1.5/oem-publisher-reseller-research.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/oem-publisher-reseller-research-v0.1.6/oem-publisher-reseller-research.zip",
     "starter_prompt": "For a fictional prime contractor, map public U.S. sales channels for the specific server model I provide. Identify the maker’s direct route, documented distributors, and several potential reseller or VAR RFQ contacts. Separate exact-model listings from broader brand channels, and label current model-specific authorization only when the maker confirms it.",
     "expected_result": "A sourced channel map separating verified roles, supplier claims, potential RFQ contacts, and unresolved authorization scope.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/oem-publisher-reseller-research-v0.1.5"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/oem-publisher-reseller-research-v0.1.6"
   },
   {
     "id": "far-compliant-commercial-item-determination",
@@ -276,10 +276,10 @@ window.catalogItems = [
     "related_ids": [
       "commercial-item-determination"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-commercial-item-determination-v0.1.5/far-compliant-commercial-item-determination.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-commercial-item-determination-v0.1.6/far-compliant-commercial-item-determination.zip",
     "starter_prompt": "Assess this fictional offer under FAR 2.101: ExampleCloud sells a standard hosted scheduling subscription to private businesses at published per-seat rates. Our buyer also wants a custom reporting dashboard. Evaluate commercial product, commercial service, and COTS status separately, and identify evidence needed before a determination.",
     "expected_result": "A commerciality analysis organized around the relevant definition and evidence gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-commercial-item-determination-v0.1.5"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-commercial-item-determination-v0.1.6"
   },
   {
     "id": "far-compliant-non-competitive-source-justification",
@@ -294,10 +294,10 @@ window.catalogItems = [
       "behind-the-buy-competition-question",
       "noncompetitive-source-justification"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-non-competitive-source-justification-v0.1.5/far-compliant-non-competitive-source-justification.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-non-competitive-source-justification-v0.1.6/far-compliant-non-competitive-source-justification.zip",
     "starter_prompt": "Review a fictional prime contractor’s proposed $48,000 purchase of a replacement control module from the original manufacturer. The requester says it is the only module that fits an installed test stand, but has no market search or compatibility evidence. Draft the four-part noncompetitive justification with clear placeholders for unsupported claims; do not present it as approved.",
     "expected_result": "A four-part justification draft or evidence checklist that distinguishes research from assumptions.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-non-competitive-source-justification-v0.1.5"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-non-competitive-source-justification-v0.1.6"
   },
   {
     "id": "far-compliant-price-analysis-for-goods",
@@ -311,10 +311,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-true-cost-of-a-supplier"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-goods-v0.1.5/far-compliant-price-analysis-for-goods.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-goods-v0.1.6/far-compliant-price-analysis-for-goods.zip",
     "starter_prompt": "For a fictional government-funded fixed-price purchase, compare quotes for 20 monitors of the same model: Alder at $1,120 each with delivery in two weeks, Birch at $1,190 each with delivery in one week, and Cedar at $1,340 each with freight unclear. The program needs them in ten days and proposes Birch. Draft a price justification and flag comparability gaps.",
     "expected_result": "A price analysis comparing the quotes and explaining unresolved differences.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-goods-v0.1.5"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-goods-v0.1.6"
   },
   {
     "id": "indirect-and-commercial-price-analysis-for-services-lite",
@@ -328,10 +328,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-true-cost-of-a-supplier"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/indirect-and-commercial-price-analysis-for-services-lite-v0.2.4/indirect-and-commercial-price-analysis-for-services-lite.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/indirect-and-commercial-price-analysis-for-services-lite-v0.2.5/indirect-and-commercial-price-analysis-for-services-lite.zip",
     "starter_prompt": "For a fictional internal training purchase, compare an $8,400 proposal for six virtual sessions with a $9,100 proposal for four onsite sessions plus materials. Our team prefers onsite delivery. Draft a short price-reasonableness note that addresses the scope difference and identifies what needs clarification before award. This is a company indirect purchase, not a government subcontract.",
     "expected_result": "A concise price comparison that addresses scope differences and evidence gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/indirect-and-commercial-price-analysis-for-services-lite-v0.2.4"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/indirect-and-commercial-price-analysis-for-services-lite-v0.2.5"
   },
   {
     "id": "far-compliant-price-analysis-for-subcontracts-lite",
@@ -345,10 +345,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-true-cost-of-a-supplier"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-subcontracts-lite-v0.2.6/far-compliant-price-analysis-for-subcontracts-lite.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-subcontracts-lite-v0.2.7/far-compliant-price-analysis-for-subcontracts-lite.zip",
     "starter_prompt": "Draft a BID SUMMARY & PRICE ANALYSIS for a fictional fixed-price inspection subcontract. Two bidders quoted $142,000 and $151,000 for a six-month scope. The lower quote excludes travel, estimated separately at $14,000; the higher quote includes travel. The team proposes the $151,000 offer. Compare the known prices, flag the travel uncertainty, and include an element findings table.",
     "expected_result": "A bid summary and element findings table with a supported price conclusion or stated gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-subcontracts-lite-v0.2.6"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-subcontracts-lite-v0.2.7"
   },
   {
     "id": "software-saas-negotiation-strategy",
@@ -362,10 +362,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-butterfly-effect"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/software-saas-negotiation-strategy-v0.1.5/software-saas-negotiation-strategy.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/software-saas-negotiation-strategy-v0.1.6/software-saas-negotiation-strategy.zip",
     "starter_prompt": "Prepare a negotiation strategy for a fictional federal SaaS renewal below the Simplified Acquisition Threshold. We have 40 seats at $18 per seat per month, but only 24 users log in weekly. The vendor proposes $22 per seat per month next year with annual prepayment. Give me internal questions, vendor questions, and options for seat mix, price lock, and payment terms.",
     "expected_result": "A set of internal discovery questions, vendor questions, and negotiation options.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/software-saas-negotiation-strategy-v0.1.5"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/software-saas-negotiation-strategy-v0.1.6"
   },
   {
     "id": "dd1149-generator",
@@ -460,10 +460,10 @@ window.catalogItems = [
     "related_ids": [
       "dd1149-generator"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-receipt-discrepancy-v0.1.3/government-property-receipt-discrepancy.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-receipt-discrepancy-v0.1.4/government-property-receipt-discrepancy.zip",
     "starter_prompt": "Draft a concise receipt discrepancy email for this fictional shipment: five Government-furnished tablets arrived, the packing list names only four serial numbers, and the shipment label says Contract B while the advance notice says Contract A. Request corrected records and written clarification of the accountable contract without assuming which document is right.",
     "expected_result": "A notice that identifies the shipment mismatch and requests the missing records.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/government-property-receipt-discrepancy-v0.1.3"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/government-property-receipt-discrepancy-v0.1.4"
   },
   {
     "id": "government-property-contract-transfer-guide",
@@ -478,10 +478,10 @@ window.catalogItems = [
       "dd1149-generator",
       "one-asset-three-identities"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-contract-transfer-guide-v0.1.3/government-property-contract-transfer-guide.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-contract-transfer-guide-v0.1.4/government-property-contract-transfer-guide.zip",
     "starter_prompt": "Our fictional team wants to use a Government-owned test unit accountable to Contract A on Contract B next month. It will stay in the same lab, and no approval or contract modification is on file. Explain why physical location does not settle accountability, what authorization and record changes need confirmation, and who must decide before use.",
     "expected_result": "A scenario checklist that separates proposed movement from authorized contract transfer.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/government-property-contract-transfer-guide-v0.1.3"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/government-property-contract-transfer-guide-v0.1.4"
   },
   {
     "id": "government-property-ltdd-relief-letter-generator",
@@ -497,10 +497,10 @@ window.catalogItems = [
       "physical-inventory-count-sheet-generator",
       "when-property-disappears"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-ltdd-relief-letter-generator-v0.1.4/government-property-ltdd-relief-letter-generator.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-ltdd-relief-letter-generator-v0.1.5/government-property-ltdd-relief-letter-generator.zip",
     "starter_prompt": "Review this fictional LTDD case before drafting a relief letter. A Government-furnished laptop on Contract A was last inventoried March 15, its custodian changed April 2, and it was reported missing May 10. We have the inventory signoff but no transfer acknowledgment or search record. Separate known facts from assumptions, identify the most important evidence gaps, and outline what can be said now.",
     "expected_result": "An evidence-gap review and draft structure that distinguishes known facts from assumptions.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/government-property-ltdd-relief-letter-generator-v0.1.4"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/government-property-ltdd-relief-letter-generator-v0.1.5"
   },
   {
     "id": "government-property-written-direction-request-generator",
@@ -514,10 +514,10 @@ window.catalogItems = [
     "related_ids": [
       "government-property-disposition-preparation-generator"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-written-direction-request-generator-v0.1.3/government-property-written-direction-request-generator.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/government-property-written-direction-request-generator-v0.1.4/government-property-written-direction-request-generator.zip",
     "starter_prompt": "Draft a short request for written direction in this fictional situation: Contract A ended June 30, but three Government-furnished calibration units remain on site. The property team has no disposition instructions and proposes moving them to Contract B. Ask the Contracting Officer for the authorized next step without implying the transfer is approved.",
     "expected_result": "A focused request stating the property status and the specific decision needed.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/government-property-written-direction-request-generator-v0.1.3"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/government-property-written-direction-request-generator-v0.1.4"
   },
   {
     "id": "weighted-guidelines-calculator",
@@ -736,10 +736,10 @@ window.catalogItems = [
       "architecture-of-risk",
       "weighted-guidelines-calculator"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/prime-contract-negotiation-preparation-assistant-v0.1.0/prime-contract-negotiation-preparation-assistant.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/prime-contract-negotiation-preparation-assistant-v0.1.1/prime-contract-negotiation-preparation-assistant.zip",
     "starter_prompt": "For a fictional prime-contract modification, our current proposal offers delivery in 10 weeks. The Government asked us to review the price but gave no target. Contracts has not approved a lower price or later date. Compare three conditional approaches that link price, schedule, scope, and acceptance; identify the evidence and approvals needed without inventing a concession.",
     "expected_result": "Conditional negotiation packages with distinct give/get terms, trade-offs, evidence gaps, and approval questions; no unsupported price target.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/prime-contract-negotiation-preparation-assistant-v0.1.0"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/prime-contract-negotiation-preparation-assistant-v0.1.1"
   },
   {
     "id": "performance-on-the-record",

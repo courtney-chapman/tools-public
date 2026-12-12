@@ -1,5 +1,5 @@
 ---
-name: individual-subcontracting-plan-reviewer
+name: plan-review
 description: Use when a U.S. Government prime contractor needs to develop, review, validate goals for, or revise an individual small business subcontracting plan, including an exported plan-builder JSON record.
 ---
 

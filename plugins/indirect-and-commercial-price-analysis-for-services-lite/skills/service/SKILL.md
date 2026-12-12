@@ -1,5 +1,5 @@
 ---
-name: indirect-and-commercial-price-analysis-for-services-lite
+name: service
 description: Draft concise, evidence-based price analyses for Commercial and Indirect purchases, including services, SaaS, software, consulting, leases, equipment, and routine supplier buys. Use the buyer's stated purchasing requirements when provided; do not apply government acquisition rules by default.
 ---
 

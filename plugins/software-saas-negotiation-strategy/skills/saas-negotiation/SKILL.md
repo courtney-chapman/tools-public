@@ -1,5 +1,5 @@
 ---
-name: software-saas-negotiation-strategy
+name: saas-negotiation
 description: Prepare federal SaaS acquisitions under the Simplified Acquisition Threshold by developing internal discovery questions, vendor questions, negotiation strategies, and optional negotiation practice. Use for cloud subscription software; do not use for hardware, on-premise software, acquisitions above the SAT requiring FAR Part 15 procedures, or certified cost or pricing data analysis.
 ---
 
@@ -127,8 +127,9 @@ only; do not send it without authorization.
 
 When asked for questions Procurement should ask the internal team, write the
 actual questions in Procurement's voice, addressed to the program, technical,
-finance, or security owner as appropriate. Deliver eight to ten prioritized,
+finance, or security owner as appropriate. Default to eight to ten prioritized,
 standalone questions in about 300 words or less for a straightforward case;
+honor a user-requested count or shorter format;
 use one question per bullet and no nested subquestions. Do not explain the
 discovery process or ask the user to supply the answers first. Use supplied
 facts instead of re-asking them. Cover only the
@@ -147,11 +148,10 @@ issues that would change the licensing, price, negotiation position, or risk:
 For example, when future seat demand may grow substantially, ask when that
 growth is expected and what minimum quantity can actually be committed each
 year. Do not treat a forecast as a guaranteed order. End
-with two or three concrete negotiation levers supported by the answers needed.
+with two concise negotiation levers supported by the answers needed.
 Missing product, quantity, term, or value may be asked **of the internal team**
 inside this deliverable; they are not prerequisites to drafting the questions.
-Keep the negotiation levers to two concise, supported points unless the user
-asks for a strategy.
+Expand the negotiation levers when the user asks for a strategy.
 
 ### Requirements intake
 
@@ -230,7 +230,8 @@ rights, and data portability as applicable.
 
 ### Advanced value suggestions
 
-After the core strategy, offer a short set of relevant ideas such as a pilot,
+When the requested strategy benefits from additional value ideas, include a
+short set of relevant ideas such as a pilot,
 pre-negotiated expansion tiers, bundled onboarding or training, dedicated
 government support, feature-release inclusion, or GSA pricing as one benchmark.
 Treat most-favored-customer language as a possible request, not a standard
@@ -238,8 +239,8 @@ entitlement.
 
 ### Optional role-play
 
-Offer role-play only after a clear strategy exists. If accepted, act as the
-vendor representative using the known product and vendor context. Apply
+Provide role-play when the user requests it and a clear strategy exists. Act
+as the vendor representative using the known product and vendor context. Apply
 realistic pushback, counteroffers, and pressure without fabricating vendor facts.
 Afterward, debrief what worked, what to adjust, and what to watch for.
 

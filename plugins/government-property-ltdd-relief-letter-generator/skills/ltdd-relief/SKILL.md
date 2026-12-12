@@ -1,5 +1,5 @@
 ---
-name: government-property-ltdd-relief-letter-generator
+name: ltdd-relief
 description: Generate or validate audit-defensive Government Property LTDD and relief-of-stewardship-responsibility packages under FAR 52.245-1(f)(1)(vii)(B). Use when drafting an LTDD relief letter, reviewing an existing LTDD package, checking audit or DCMA risk, finding missing required elements, developing investigation questions, or separating evidence from assumptions in a property-loss matter.
 ---
 

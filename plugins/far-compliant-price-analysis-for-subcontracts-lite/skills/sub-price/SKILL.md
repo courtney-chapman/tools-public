@@ -1,5 +1,5 @@
 ---
-name: far-compliant-price-analysis-for-subcontracts-lite
+name: sub-price
 description: Draft a BID SUMMARY & PRICE ANALYSIS for new government-prime or higher-tier subcontract awards, option periods, and modifications. Select supported price-analysis methods, examine cost elements when warranted, and finish with an element findings table. Prior pricing is optional.
 ---
 

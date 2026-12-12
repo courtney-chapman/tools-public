@@ -1,5 +1,5 @@
 ---
-name: government-property-contract-transfer-guide
+name: contract-transfer
 description: Explain a proposed Government property contract-to-contract transaction, prepare a scenario-specific information checklist, or review a transfer plan. Use when the user asks about GFP transfer, CAP needed on another contract, a follow-on contract, cross-contract use, or whether a move or DD Form 1149 changes accountability.
 ---
 

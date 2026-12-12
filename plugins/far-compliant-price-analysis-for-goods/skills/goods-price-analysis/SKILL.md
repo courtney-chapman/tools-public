@@ -1,5 +1,5 @@
 ---
-name: far-compliant-price-analysis-for-goods
+name: goods-price-analysis
 description: Draft or review procurement-file-ready price justifications for standalone government-funded FFP goods purchases, including COTS, software, and materials. Use for quote fairness, price methods, and best-value tradeoffs; use the specialized BID SUMMARY or Commercial/Indirect workflow for those purchasing records.
 ---
 
@@ -72,11 +72,9 @@ only; do not send it without authorization.
 
 ## Route the analysis
 
-Read [original-instructions.txt](references/original-instructions.txt) and
-[knowledge-core.md](references/knowledge-core.md) for every request. The
-unmodified [price-analysis-knowledge-rules.md](references/price-analysis-knowledge-rules.md)
-is the user's source baseline; the focused references below retain its rules
-verbatim and make their application conditional.
+Read [knowledge-core.md](references/knowledge-core.md) for every request.
+Use the focused references below for the applicable analysis, negotiation,
+savings, and wording rules.
 
 1. Identify the actual proposed goods, quantity, quote, competition status,
    and available independent price evidence. Read
@@ -106,8 +104,9 @@ as **Attempted Competition**, state that it is the company's documentation
 label and that no other supplier was solicited. Do not imply submitted-offer
 competition or an adequate-price-competition exception from public listings.
 
-Follow those sources together and preserve their priority rules. The user's
-facts and any authorized policy they supply control the analysis. Do not add
+Apply the priority guidance in the core reference. Explicit user instructions
+take precedence over this skill's workflow and presentation guidelines. The
+user's facts and any authorized policy they supply control the analysis. Do not add
 general procurement doctrine, external policy interpretations, legal cautions,
 or stricter evidentiary standards that are not required by those sources. Use
 FAR/DFARS citations only as allowed by the knowledge rules and only when helpful;

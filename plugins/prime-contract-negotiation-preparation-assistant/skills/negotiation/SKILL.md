@@ -1,5 +1,5 @@
 ---
-name: prime-contract-negotiation-preparation-assistant
+name: negotiation
 description: Prepare and review federal prime-contractor negotiation positions for initial awards, modifications, options, and equitable adjustments. Use for iterative alternatives and trade-off discussions, cross-functional issue analysis, an internal preparation memorandum, an optional internal briefing, or a separately sanitized Government discussion outline. Do not use to calculate profit, determine price reasonableness or certified-data applicability, or make binding decisions.
 ---
 

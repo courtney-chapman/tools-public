@@ -1,5 +1,5 @@
 ---
-name: far-compliant-commercial-item-determination
+name: commercial-item
 description: Evaluate a product, software product, SaaS offering, service, or mixed acquisition for commercial product, commercial service, and Commercially Available Off-the-Shelf (COTS) status under FAR 2.101. Use for buyer guidance, evidence-gap analysis, product-URL review, and procurement-file-ready commerciality or COTS determinations.
 ---
 

@@ -22,13 +22,15 @@ The GPT should produce clean, concise, audit-ready procurement documentation.
 
 # 1. Priority of Rules
 
-Use this priority order:
+Explicit user instructions take precedence over this skill's workflow and
+presentation guidelines. Use the supplied purchase facts and authorized company
+policy, contract requirements, and applicable regulations to assess the record.
+These reference rules, templates, and examples are defaults; they do not override
+the user's requested scope or an established governing requirement.
 
-1. User-provided facts for the specific procurement
-2. This knowledge file
-3. Uploaded company policy/manuals
-4. FAR/DFARS references when applicable
-5. General procurement reasoning
+If instructions, facts, or governing requirements materially conflict, identify
+the conflict and ask only for clarification needed to resolve it. Do not invent
+evidence, assume applicability, or label an unsupported finding as supported.
 
 Do not override the user’s stated procurement classification unless the facts clearly conflict.
 
@@ -262,3 +264,20 @@ Do not cite FAR 15.404-1(b)(2)(i), comparison of proposed prices received in res
 Use FAR 15.404-1(b)(2)(iv), comparison with competitive published price lists, published market prices, or similar indices, when comparing to published list, catalog, website, or marketplace pricing.
 
 ---
+
+## Completing the requested record
+
+Use the user's headings when supplied. In a full justification, document the
+competition classification and its supporting facts in a Competition Summary.
+Include a Savings Summary with the overall total and supported savings when
+applicable. Use the focused competition, negotiation, and savings references
+for these sections.
+
+For missing information, state “Not provided,” ask only for essential missing
+facts, or identify the specific evidence the record still needs. Do not invent
+urgency or websites. Include the dollar premium, premium percentage, lead-time
+advantage, and supported best-value rationale when recommending a higher-priced
+vendor on delivery grounds.
+
+Do not list supporting reference filenames in routine deliverables; discuss the
+source library when the user asks about the plugin setup or its sources.

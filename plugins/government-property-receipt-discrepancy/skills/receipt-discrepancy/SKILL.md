@@ -1,5 +1,5 @@
 ---
-name: government-property-receipt-discrepancy
+name: receipt-discrepancy
 description: Generate or validate concise Government-furnished property receipt documentation requests, shipment discrepancy notices, and requests to clarify an accountable contract. Use when GFP physically arrived with missing or conflicting papers, when received items differ from shipment records, or when reviewing a draft about those issues.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: government-property-written-direction-request-generator
+name: request
 description: Draft or validate a concise request for written Government direction about a proposed Government property action, conflicting instructions, or property remaining after performance with an unclear next step. Use for a focused subject line, question, or paragraph review too. Route receipt discrepancies and LTDD matters to their separate workflows.
 ---
 

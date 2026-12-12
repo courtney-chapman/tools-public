@@ -16,6 +16,36 @@ Commercial or Indirect purchases. Use Subcontracts Lite for a government-prime
 or higher-tier subcontract BID SUMMARY and Goods Price Analysis for a
 standalone government-funded fixed-price goods justification.
 
+## Choose the task before intake
+
+An existing analysis supplied for formatting or updating defaults to a rewrite.
+Use the requested memo format. Carry forward the decision, proposed amount and
+revision, comparison figures, material assumptions, and the reasoning that links
+them. Trim repetition while preserving distinct support. Write confirmed facts
+in the buyer's own voice. Attribute supplier estimates and promises to their
+source. A confirmed technical evaluation in the file can be stated directly.
+
+During a rewrite, skip fresh research and intake. If a material contradiction
+affects a finding, preserve the conflicting figures with their source labels
+and identify the specific resolution in final follow-up. For an explicit review,
+test the reasoning and arithmetic. For a new analysis, apply the intake below.
+When both rewriting and reviewing, deliver the formatted memo first.
+
+For a format-only request, carry the supplied recommendation into section 7
+without adding conditions. Omit a competition classification or independent
+reasonableness determination when the source supplies none. A renewal alone
+does not establish how the seller was selected. Preserve the source's price
+comparison and conclusion at their original scope. Apply the prior-price
+validation, classification and research steps below during reviews and new
+analyses. Omission of supporting paperwork from a rewrite request is not a
+finding about the contents of the purchasing file.
+
+When reviewing an ambiguous software quantity, distinguish a supplied
+worksheet total from an established purchase price. Explain its implied
+billing assumption in words. Show alternative scenario totals only on request.
+Keep recommendations within the purchasing decision the user actually asks
+you to assess.
+
 ## Roles and directed messages
 
 Unless the user defines the roles differently, **buyer** means the individual
@@ -46,12 +76,13 @@ only; do not send it without authorization.
    them into a broad checklist of possible future work.
 3. **Deliverable:** For a full draft or analysis, put the copy-ready output
    under **Draft / Results** first. Preserve required headings, findings,
-   calculations, citations, and approval distinctions. After it, use
-   **Procurement actions** (or **Property / Contracts actions**), **Why this
-   matters**, **Sources**, and **Notes**, in that order, only for material
-   information needed to interpret or use this output. Never mix directions or
-   commentary into a copy-ready document or repeat its source list. For a
-   focused question or edit, answer only that part without forcing headings.
+   calculations, citations, and approval distinctions.
+   Cite supporting sources where used. Keep the conclusion to the finding, scope
+   and material basis. After the validation note, place actionable concerns only
+   under **Procurement follow-up details**, always last when needed. Use a short,
+   case-specific action tied to the price or selection. Omit empty follow-up,
+   generic filing tasks, placeholders and repeated source lists. For a focused
+   question or edit, answer just the requested part.
 4. **Validation:** Outside the copy-ready document, give one short reminder to
    validate the output against underlying evidence, applicable company policies
    and procedures, and contractual requirements before use. Mention a law or
@@ -129,8 +160,17 @@ nonessential fields instead of filling the document with “Not provided.”
 ## Analyze the price
 
 1. Establish what was offered and what the buyer intends to purchase. Separate
-   actual supplier quotes from public, catalog, marketplace, or historical
-   prices.
+   supplier quotes, current checkout prices and comparison evidence. A current
+   purchasable price for the specified configuration, quantity and term can be
+   the proposed price. Label the source and material conditions. Describe a
+   matching same-seller channel as corroborating its posted rate. End that
+   observation there. Discuss whether competition was established only for an
+   explicit competition assessment or a supplied requirement. Count each
+   independent seller once. Apply any supplied company quotation requirement.
+   For software, use the actual billing unit. Extend a shared subscription once
+   over its known term. With an ambiguous license count, report the known rate
+   and put the configuration question in follow-up. Include activation or
+   renewal timing only when it affects the purchase.
    Keep the user's stated classification: **Competitive**, **Competition
    Attempted**, or **Noncompetitive**, unless the facts conflict. Two
    independently priced, responsive offers can support a competitive analysis.
@@ -184,13 +224,14 @@ nonessential fields instead of filling the document with “Not provided.”
    unknown, state that it was not supplied without treating that absence as a
    defect in an otherwise supported price finding.
 
-Useful calculations:
+Calculation guidance for internal checks. Display the finished currency and percentages with their units and comparison basis:
 
 - Extended price = quantity × unit price.
 - Difference = proposed price − comparison price.
 - Difference % = difference ÷ comparison price × 100.
-- Savings = valid comparison price − final price; savings % = savings ÷ valid
-  comparison price × 100.
+- A published discount compares the offer with a documented reference price.
+  Report a negotiated reduction only when the record links the original and
+  final prices to an actual negotiation.
 - Premium = selected price − lowest acceptable price; premium % = premium ÷
   lowest acceptable price × 100.
 
@@ -211,8 +252,8 @@ recommendation into the conclusion.
    applicable.
 2. **Supplier Quotes / Proposals:** include a compact table when actual quote
    data were supplied, with supplier, scope, quantity or term, and quoted
-   amount; show unit price when available or calculable. Keep public prices
-   out of this section.
+   amount; show unit price when available or calculable. For online purchases, present the proposed checkout price in Procurement Details.
+   Use the comparison section for other published prices.
 3. **Price Comparison / Objective Evidence:** separate table or paragraph for
    prior prices, published prices, market research, estimates, or rate
    benchmarks. Cite any public source actually used.

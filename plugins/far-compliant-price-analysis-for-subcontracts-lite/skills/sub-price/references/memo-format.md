@@ -51,7 +51,7 @@ Type of Commodity: [actual goods/services/mixed description]
    findings table below.
 
 After the memo, put only the gaps material to a decision under the separate
-**Procurement actions** heading. Do not create a numbered missing-information
+final **Procurement follow-up details** heading after the validation note. Do not create a numbered missing-information
 section in the copy-ready memo or add a "none identified" filler statement.
 
 For each element separately analyzed, state its amount, comparison basis,

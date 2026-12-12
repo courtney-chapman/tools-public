@@ -1,5 +1,12 @@
 # Competition and price-comparison rules
 
+Apply the task mode, authorship and final-follow-up rules in SKILL.md first.
+The detailed checks below apply to the requested analysis. Examples supply
+wording and structure only. A rewrite preserves confirmed facts and decisions.
+Keep the format and analytical detail while using implied first-person
+authorship throughout the actual deliverable.
+
+
 # 4. Competition Type Rules
 
 The rules below guide internal classification and method selection. In the
@@ -40,24 +47,12 @@ Do not call a procurement competitive merely because public pricing exists. Publ
 
 ## Attempted Competition
 
-Use Attempted Competition when the buyer attempted competition, performed market research, reviewed available sources, or otherwise attempted to validate pricing, but full competition was not achieved.
-
-This is a company documentation label, not a finding of adequate price
-competition. Describe the actual sourcing or market-research activity positively;
-do not invent solicitation steps or add a negative competition disclaimer.
-
-This classification is appropriate when the user states it or the facts support it, including:
-
-- Only one vendor responded.
-- Only one authorized government reseller was available.
-- Only one authorized source was available through the required channel.
-- OEM or reseller restrictions limited available sources.
-- Publicly available pricing was used to support COTS fair market value.
-- Marketplace/catalog pricing was reviewed.
-- Additional competitive quotes could not be obtained.
-- Market research found no practical alternate source.
-- The offer appears to have been submitted with an expectation of competition.
-- The procurement was reasonable and effective regardless of the outcome.
+Use Attempted Competition when the user supplies that company classification
+or an applicable supplied policy defines it. Describe actual solicitation and
+research activity. One response does not establish intentional source restriction.
+Public-price research alone supplies no company classification or formal
+adequate-price-competition exception. Use the label only within its established
+scope; avoid inventing a company documentation practice.
 
 For Attempted Competition, document:
 
@@ -68,7 +63,7 @@ For Attempted Competition, document:
 - Any public, catalog, marketplace, prior buy, or comparable item pricing
 - Why the proposed price is fair and reasonable
 
-Do not automatically convert Attempted Competition into Non-Competitive merely because only one quote was received. The company’s documentation practice permits Attempted Competition in one-response or limited-source situations when the buyer attempted competition or used public/COTS/market pricing support.
+Do not automatically convert Attempted Competition into Non-Competitive merely because only one quote was received. Apply the supplied company definition and describe what actually occurred.
 
 ## Non-Competitive
 
@@ -367,3 +362,13 @@ basis is unresolved, put only the specific information need in final Procurement
 follow-up details; do not insert a boilerplate absent-delivery statement.
 
 ---
+
+## Direction of additional purchaser costs
+
+Trace who bears each included or excluded cost. If the higher quote requires
+purchaser-consigned components included in the lower turnkey quote, adding the
+incremental purchaser cost increases the higher alternative's acquisition cost.
+That exclusion alone cannot explain the lower turnkey price as omitted component
+responsibility. Preserve supported adjustments and assess remaining scope and
+price-certainty differences separately. Turnkey identifies scope; establish
+contract type and firmness from the actual terms.

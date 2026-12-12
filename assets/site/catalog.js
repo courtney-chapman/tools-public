@@ -311,10 +311,10 @@ window.catalogItems = [
     "related_ids": [
       "behind-the-buy-true-cost-of-a-supplier"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-goods-v0.1.21/far-compliant-price-analysis-for-goods.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-price-analysis-for-goods-v0.1.24/far-compliant-price-analysis-for-goods.zip",
     "starter_prompt": "For a fictional government-funded fixed-price purchase, compare quotes for 20 monitors of the same model: Alder at $1,120 each with delivery in two weeks, Birch at $1,190 each with delivery in one week, and Cedar at $1,340 each with freight unclear. The program needs them in ten days and proposes Birch. Draft a price justification and flag comparability gaps.",
     "expected_result": "A price analysis comparing the quotes and explaining unresolved differences.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-goods-v0.1.21"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-price-analysis-for-goods-v0.1.24"
   },
   {
     "id": "indirect-and-commercial-price-analysis-for-services-lite",

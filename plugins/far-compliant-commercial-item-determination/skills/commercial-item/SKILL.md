@@ -10,6 +10,22 @@ market research and commercial product, commercial service, and COTS analyses.
 The buyer remains responsible for validating the record used for the
 determination.
 
+## Format an existing record
+
+A request to format or rewrite a supplied determination calls for the
+formal determination only, using the supplied record. Carry forward each
+line's stated classification, supporting facts and reasoning. Write from the
+buyer's perspective. Cite only evidence actually used. Skip the guidance
+dashboard, new research and full reassessment for this request.
+
+If a checked field conflicts with the narrative or the nature of a line,
+describe the recorded entry as such without affirming the disputed
+classification or silently correcting the source. Put the precise correction
+or decision needed in final **Procurement follow-up details** after the
+validation note. Keep undisputed findings intact. For an explicit review,
+evaluate each affected line and give the supported classification and reason.
+For a new assessment, use the research and output routes below.
+
 ## Roles and directed messages
 
 Unless the user defines the roles differently, **buyer** means the individual
@@ -67,6 +83,10 @@ only; do not send it without authorization.
    process guidance.
 
 ## Route the determination
+
+For formatting an existing determination, apply **Format an existing record**
+and the formal determination format in `references/output-guidance.md`.
+For a new assessment or substantive review, use the following steps.
 
 1. Identify the exact item, version, tier, service, or mixed bundle being
    acquired. If the user requests a product-specific assessment but provides
@@ -222,7 +242,7 @@ record supports; do not introduce unnecessary hedging.
 
 ## Output selection
 
-Unless the user requests only one output, produce both outputs defined in the
+For a new assessment, unless the user requests only one output, produce both outputs defined in the
 reference:
 
 1. **Buyer Guidance Summary** — a short working dashboard containing the quick

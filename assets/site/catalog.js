@@ -276,10 +276,10 @@ window.catalogItems = [
     "related_ids": [
       "commercial-item-determination"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-commercial-item-determination-v0.1.6/far-compliant-commercial-item-determination.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-commercial-item-determination-v0.1.7/far-compliant-commercial-item-determination.zip",
     "starter_prompt": "Assess this fictional offer under FAR 2.101: ExampleCloud sells a standard hosted scheduling subscription to private businesses at published per-seat rates. Our buyer also wants a custom reporting dashboard. Evaluate commercial product, commercial service, and COTS status separately, and identify evidence needed before a determination.",
     "expected_result": "A commerciality analysis organized around the relevant definition and evidence gaps.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-commercial-item-determination-v0.1.6"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-commercial-item-determination-v0.1.7"
   },
   {
     "id": "far-compliant-non-competitive-source-justification",
@@ -294,10 +294,10 @@ window.catalogItems = [
       "behind-the-buy-competition-question",
       "noncompetitive-source-justification"
     ],
-    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-non-competitive-source-justification-v0.1.6/far-compliant-non-competitive-source-justification.zip",
+    "primary_url": "https://github.com/courtney-chapman/tools-public/releases/download/far-compliant-non-competitive-source-justification-v0.1.7/far-compliant-non-competitive-source-justification.zip",
     "starter_prompt": "Review a fictional prime contractor’s proposed $48,000 purchase of a replacement control module from the original manufacturer. The requester says it is the only module that fits an installed test stand, but has no market search or compatibility evidence. Draft the four-part noncompetitive justification with clear placeholders for unsupported claims; do not present it as approved.",
     "expected_result": "A four-part justification draft or evidence checklist that distinguishes research from assumptions.",
-    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-non-competitive-source-justification-v0.1.6"
+    "release_url": "https://github.com/courtney-chapman/tools-public/releases/tag/far-compliant-non-competitive-source-justification-v0.1.7"
   },
   {
     "id": "far-compliant-price-analysis-for-goods",

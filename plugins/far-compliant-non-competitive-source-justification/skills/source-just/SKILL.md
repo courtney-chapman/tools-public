@@ -10,6 +10,22 @@ fact-based noncompetitive subcontract justification for Procurement. Draft
 from the user's facts and available public research. Do not present the PM's
 draft as Procurement approval, legal advice, or a completed price analysis.
 
+## Format an existing record
+
+When an existing justification is supplied for formatting or rewriting, use
+the four-part PM form with the facts, selection, alternatives and rationale
+already supplied. State confirmed facts directly. Keep an evaluated supplier
+distinct from an unevaluated lead. Preserve the scope of the technical
+evaluation and avoid adding a finding about an individual supplier unless
+the record establishes it. A selected source need not be uniquely capable.
+
+This route uses the supplied record. Skip the new-draft research, intake and
+fill-in prompts. Omit unknown optional details. Use plain factual prose in
+all four sections, including Unique Qualifications. If a material issue
+needs action, place one specific action under final **Procurement follow-up
+details** after the validation note. For a requested review, assess the
+strength of the selection and identify any unresolved alternative directly.
+
 ## Roles and directed messages
 
 Unless the user defines the roles differently, **buyer** means the individual
@@ -75,7 +91,8 @@ into the justification.
 
 | Request | Route |
 |---|---|
-| Draft or improve the justification | Read `references/intake-and-research.md` and research identifiable suppliers, alternatives, and public prices first. Then read `references/four-part-form.md` and `references/applicability-and-review.md`; draft the strongest supported four-part PM narrative. |
+| Format or rewrite an existing justification | Apply **Format an existing record** and the four headings in `references/four-part-form.md`. Complete the rewrite from supplied facts. |
+| Draft a new justification or substantively strengthen its basis | Read `references/intake-and-research.md` and research identifiable suppliers, alternatives, and public prices first. Then read `references/four-part-form.md` and `references/applicability-and-review.md`; draft the strongest supported four-part PM narrative. |
 | Review an existing justification | Read all three references. Check factual support, supplier dispositions, classification, and the applicable contract or clause before strengthening the four-part draft. |
 | Market research only | Read `references/intake-and-research.md`; report sources, plausible alternatives, capabilities, price evidence, and exact unresolved purchase-specific facts. Use the four-part form only if requested. |
 | Email or questions for the buyer | Keep the requester/PM as sender and the purchasing buyer as recipient when that is the user's context. Read only the references needed for factual support; draft the internal message or questions requested, without forcing the four-part form or turning it into a vendor request. |
@@ -99,7 +116,7 @@ volunteering their task lists.
   requirement on the evidence. A continuity or transition advantage may
   support noncompetition without proving exclusivity. Preserve the user's
   requested label while flagging a material classification conflict.
-- If an alternative may meet the requirement, say so. Use targeted `[INSERT]`
+- If an alternative may meet the requirement, say so. For a new draft, use targeted `[INSERT]`
   fields for purchase-specific facts, quantitative impacts, and approvals that
   public research cannot establish. Do not fabricate them.
 - Check the actual prime contract, clause version, and applicability before

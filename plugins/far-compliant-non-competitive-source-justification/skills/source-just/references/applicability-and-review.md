@@ -42,10 +42,12 @@ alternatives before assessing:
 - statements that overclaim completed market research or supplier
   disqualification.
 
-Briefly flag material conflicts that the PM must resolve, but do not lead with a
-Procurement rejection analysis or replace Sole Source with Single Source unless
-the user asks for classification advice. Then provide strengthened language in
-the four-part form, using targeted `[INSERT]` fields for missing support. Keep
+Provide strengthened language in the four-part form, using targeted `[INSERT]`
+fields for missing support. After the form, briefly flag material conflicts
+that the PM must resolve, but do not lead with a Procurement rejection analysis
+or replace Sole Source with Single Source unless the user asks for
+classification advice. Follow the entrypoint’s order for review, validation
+and final remaining actions. Keep
 the result concise, plain, professional, procurement-file-ready, and free of
 marketing language.
 

@@ -4,7 +4,7 @@ Research public evidence of who makes, publishes, distributes, sells, supports, 
 
 ## Use
 
-Install the plugin from the [versioned ZIP](https://github.com/courtney-chapman/tools-public/releases/tag/oem-publisher-reseller-research-v0.1.5) or the [Tools Public marketplace](https://github.com/courtney-chapman/tools-public/blob/main/docs/install-plugins.md). Live public web research must be available to verify current claims.
+Install the plugin from the [versioned ZIP](https://github.com/courtney-chapman/tools-public/releases/download/oem-publisher-reseller-research-v0.1.6/oem-publisher-reseller-research.zip) or the [Tools Public marketplace](https://github.com/courtney-chapman/tools-public/blob/main/docs/install-plugins.md). Live public web research must be available to verify current claims.
 
 Try:
 

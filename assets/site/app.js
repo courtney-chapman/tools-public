@@ -413,3 +413,13 @@
     document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
 })();
+
+// Moving banner: four scenes, one at a time. Pauses off screen, when a scene is chosen, and for reduced motion.
+(()=>{const r=document.getElementById('rot');if(!r)return;const sc=[...r.querySelectorAll('.sc')],t=r.querySelector('.tabs'),b=[...t.querySelectorAll('button:not(.pz)')],p=t.querySelector('.pz'),st=r.querySelector('.stage'),inn=r.querySelector('.in');let n=0;
+const go=i=>{n=i;sc.forEach((s,k)=>{s.classList.toggle('on',k===i);s.setAttribute('aria-hidden',k!==i)});b.forEach((x,k)=>x.setAttribute('aria-pressed',k===i))};
+const stop=v=>{t.classList.toggle('stop',v);p.setAttribute('aria-label',v?'Play':'Pause')};
+b.forEach((x,k)=>{x.onclick=()=>{stop(true);if(k!==n)go(k)};x.querySelector('s').addEventListener('animationend',()=>go((n+1)%sc.length))});
+p.onclick=()=>stop(!t.classList.contains('stop'));
+const fit=()=>{const k=Math.min(1,st.clientWidth/600);inn.style.transform='scale('+k+')';st.style.height=516*k+'px'};new ResizeObserver(fit).observe(st);fit();
+new IntersectionObserver(e=>r.classList.toggle('held',!e[0].isIntersecting)).observe(r);
+stop(matchMedia('(prefers-reduced-motion:reduce)').matches);go(0)})();
